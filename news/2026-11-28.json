@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T19:40:28.539151+07:00",
+  "updatedAt": "2026-11-29T02:39:51.702608+07:00",
   "items": [
     {
       "title": "Apple bị OpenAI kiện ngược trong vụ đánh cắp bí mật thương mại",
@@ -11,6 +11,16 @@
       "summary": "Apple từng kiện OpenAI với cáo buộc đánh cắp bí mật thương mại nhưng giờ công ty mẹ ChatGPT lại đâm đơn kiện ngược lại nhà sản xuất iPhone, khiến vụ tranh chấp trở nên phức tạp hơn.",
       "image": "",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "OpenAI kiện ngược Apple đánh cắp bí mật thương mại",
+      "url": "https://vnexpress.net/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-5150060.html",
+      "at": 1795870000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "OpenAI đệ đơn kiện lên tòa án liên bang California, cáo buộc Apple có hành vi kinh doanh bất hợp pháp, gây thiệt hại và cạnh tranh không công bằng.",
+      "image": "thumbs/13f1576b1fafbebbaab558e2.webp",
+      "source": "VnExpress"
     },
     {
       "title": "AI là cơ hội để phụ nữ 'thể hiện vai trò quan trọng'",
