@@ -1,7 +1,17 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T15:02:44.865889+07:00",
+  "updatedAt": "2026-11-28T19:40:28.539151+07:00",
   "items": [
+    {
+      "title": "Apple bị OpenAI kiện ngược trong vụ đánh cắp bí mật thương mại",
+      "url": "https://thanhnien.vn/apple-bi-openai-kien-nguoc-trong-vu-danh-cap-bi-mat-thuong-mai-185261128154925953.htm",
+      "at": 1795863360000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Apple từng kiện OpenAI với cáo buộc đánh cắp bí mật thương mại nhưng giờ công ty mẹ ChatGPT lại đâm đơn kiện ngược lại nhà sản xuất iPhone, khiến vụ tranh chấp trở nên phức tạp hơn.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "AI là cơ hội để phụ nữ 'thể hiện vai trò quan trọng'",
       "url": "https://vnexpress.net/ai-la-co-hoi-de-phu-nu-the-hien-vai-tro-quan-trong-5149809.html",
@@ -20,6 +30,16 @@
       "score": 8,
       "summary": "GS Terence Tao của UCLA cho rằng những phát hiện chấn động gần đây của AI về toán học đang buộc giới nghiên cứu phải thay đổi triệt để.",
       "image": "thumbs/f5b48098f819e4053e32023e.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Singapore đàm phán với Mỹ để duy trì nguồn chip AI tiên tiến",
+      "url": "https://vnexpress.net/singapore-dam-phan-voi-my-de-duy-tri-nguon-chip-ai-tien-tien-5150013.html",
+      "at": 1795857012000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Sau thông tin Nvidia dừng vận chuyển chip đến Singapore, Phó thủ tướng nước này thông báo đang trao đổi với Mỹ và doanh nghiệp trong nước.",
+      "image": "thumbs/5cb899c3b243d58ec3357772.webp",
       "source": "VnExpress"
     }
   ]
