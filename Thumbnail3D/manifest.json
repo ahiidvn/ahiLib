@@ -4,6 +4,42 @@
   [
    "porcelain",
    "Sứ & Gốm"
+  ],
+  [
+   "glass",
+   "Kính & Pha Lê"
+  ],
+  [
+   "metal",
+   "Ánh Kim"
+  ],
+  [
+   "architecture",
+   "Kiến Trúc"
+  ],
+  [
+   "textile",
+   "Giấy & Vải"
+  ],
+  [
+   "tech",
+   "Công Nghệ"
+  ],
+  [
+   "geometry",
+   "Hình Học"
+  ],
+  [
+   "nature",
+   "Thiên Nhiên Cách Điệu"
+  ],
+  [
+   "liquid",
+   "Chất Lỏng & Hạt"
+  ],
+  [
+   "studio",
+   "Vật Thể Studio"
   ]
  ],
  "items": [
@@ -21,6 +57,1590 @@
    "group": "porcelain",
    "file": "bg/T002.webp",
    "thumb": "thumbs/T002.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T003",
+   "name": "Đĩa sứ chồng nghiêng",
+   "group": "porcelain",
+   "file": "bg/T003.webp",
+   "thumb": "thumbs/T003.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T004",
+   "name": "Vỏ ốc gốm",
+   "group": "porcelain",
+   "file": "bg/T004.webp",
+   "thumb": "thumbs/T004.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T005",
+   "name": "Sóng gốm men rạn",
+   "group": "porcelain",
+   "file": "bg/T005.webp",
+   "thumb": "thumbs/T005.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T006",
+   "name": "Vòm gốm đục lỗ",
+   "group": "porcelain",
+   "file": "bg/T006.webp",
+   "thumb": "thumbs/T006.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T007",
+   "name": "Chuỗi hạt sứ",
+   "group": "porcelain",
+   "file": "bg/T007.webp",
+   "thumb": "thumbs/T007.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T008",
+   "name": "Ấm trà điêu khắc",
+   "group": "porcelain",
+   "file": "bg/T008.webp",
+   "thumb": "thumbs/T008.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T009",
+   "name": "Ngói gốm vảy cá",
+   "group": "porcelain",
+   "file": "bg/T009.webp",
+   "thumb": "thumbs/T009.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T010",
+   "name": "Cột sứ khía",
+   "group": "porcelain",
+   "file": "bg/T010.webp",
+   "thumb": "thumbs/T010.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T011",
+   "name": "Khối gốm đất nung",
+   "group": "porcelain",
+   "file": "bg/T011.webp",
+   "thumb": "thumbs/T011.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T012",
+   "name": "Bát men ngọc",
+   "group": "porcelain",
+   "file": "bg/T012.webp",
+   "thumb": "thumbs/T012.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T013",
+   "name": "Lá sứ cong",
+   "group": "porcelain",
+   "file": "bg/T013.webp",
+   "thumb": "thumbs/T013.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T014",
+   "name": "Mặt nạ gốm trừu tượng",
+   "group": "porcelain",
+   "file": "bg/T014.webp",
+   "thumb": "thumbs/T014.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T015",
+   "name": "Hoa văn khắc nổi",
+   "group": "porcelain",
+   "file": "bg/T015.webp",
+   "thumb": "thumbs/T015.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T016",
+   "name": "Bình cổ cao",
+   "group": "porcelain",
+   "file": "bg/T016.webp",
+   "thumb": "thumbs/T016.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T017",
+   "name": "Gốm xếp nếp",
+   "group": "porcelain",
+   "file": "bg/T017.webp",
+   "thumb": "thumbs/T017.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T018",
+   "name": "Cánh quạt sứ",
+   "group": "porcelain",
+   "file": "bg/T018.webp",
+   "thumb": "thumbs/T018.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T019",
+   "name": "Vòng gốm lồng nhau",
+   "group": "porcelain",
+   "file": "bg/T019.webp",
+   "thumb": "thumbs/T019.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T020",
+   "name": "Tượng gốm giọt nước",
+   "group": "porcelain",
+   "file": "bg/T020.webp",
+   "thumb": "thumbs/T020.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T021",
+   "name": "Lăng kính cầu vồng",
+   "group": "glass",
+   "file": "bg/T021.webp",
+   "thumb": "thumbs/T021.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T022",
+   "name": "Bong bóng kính",
+   "group": "glass",
+   "file": "bg/T022.webp",
+   "thumb": "thumbs/T022.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T023",
+   "name": "Thác pha lê",
+   "group": "glass",
+   "file": "bg/T023.webp",
+   "thumb": "thumbs/T023.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T024",
+   "name": "Ống kính trong",
+   "group": "glass",
+   "file": "bg/T024.webp",
+   "thumb": "thumbs/T024.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T025",
+   "name": "Khối kính khắc",
+   "group": "glass",
+   "file": "bg/T025.webp",
+   "thumb": "thumbs/T025.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T026",
+   "name": "Đĩa kính xoay",
+   "group": "glass",
+   "file": "bg/T026.webp",
+   "thumb": "thumbs/T026.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T027",
+   "name": "Bình thủy tinh mỏng",
+   "group": "glass",
+   "file": "bg/T027.webp",
+   "thumb": "thumbs/T027.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T028",
+   "name": "Mặt kính gợn sóng",
+   "group": "glass",
+   "file": "bg/T028.webp",
+   "thumb": "thumbs/T028.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T029",
+   "name": "Kim cương lớn",
+   "group": "glass",
+   "file": "bg/T029.webp",
+   "thumb": "thumbs/T029.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T030",
+   "name": "Cầu kính nước",
+   "group": "glass",
+   "file": "bg/T030.webp",
+   "thumb": "thumbs/T030.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T031",
+   "name": "Tấm acrylic xếp lớp",
+   "group": "glass",
+   "file": "bg/T031.webp",
+   "thumb": "thumbs/T031.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T032",
+   "name": "Ly rượu điêu khắc",
+   "group": "glass",
+   "file": "bg/T032.webp",
+   "thumb": "thumbs/T032.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T033",
+   "name": "Hạt kính rơi",
+   "group": "glass",
+   "file": "bg/T033.webp",
+   "thumb": "thumbs/T033.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T034",
+   "name": "Vòm kính nhà kính",
+   "group": "glass",
+   "file": "bg/T034.webp",
+   "thumb": "thumbs/T034.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T035",
+   "name": "Kính màu ghép",
+   "group": "glass",
+   "file": "bg/T035.webp",
+   "thumb": "thumbs/T035.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T036",
+   "name": "Xoắn kính",
+   "group": "glass",
+   "file": "bg/T036.webp",
+   "thumb": "thumbs/T036.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T037",
+   "name": "Thấu kính đôi",
+   "group": "glass",
+   "file": "bg/T037.webp",
+   "thumb": "thumbs/T037.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T038",
+   "name": "Gạch kính",
+   "group": "glass",
+   "file": "bg/T038.webp",
+   "thumb": "thumbs/T038.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T039",
+   "name": "Giọt mật ong kính",
+   "group": "glass",
+   "file": "bg/T039.webp",
+   "thumb": "thumbs/T039.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T040",
+   "name": "Pha lê thạch anh",
+   "group": "glass",
+   "file": "bg/T040.webp",
+   "thumb": "thumbs/T040.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T041",
+   "name": "Dải đồng uốn",
+   "group": "metal",
+   "file": "bg/T041.webp",
+   "thumb": "thumbs/T041.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T042",
+   "name": "Quả cầu champagne",
+   "group": "metal",
+   "file": "bg/T042.webp",
+   "thumb": "thumbs/T042.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T043",
+   "name": "Lưới kim loại",
+   "group": "metal",
+   "file": "bg/T043.webp",
+   "thumb": "thumbs/T043.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T044",
+   "name": "Bánh răng vàng nhạt",
+   "group": "metal",
+   "file": "bg/T044.webp",
+   "thumb": "thumbs/T044.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T045",
+   "name": "Lá vàng mỏng",
+   "group": "metal",
+   "file": "bg/T045.webp",
+   "thumb": "thumbs/T045.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T046",
+   "name": "Vòng titan",
+   "group": "metal",
+   "file": "bg/T046.webp",
+   "thumb": "thumbs/T046.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T047",
+   "name": "Ống đồng xếp",
+   "group": "metal",
+   "file": "bg/T047.webp",
+   "thumb": "thumbs/T047.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T048",
+   "name": "Kim loại lỏng",
+   "group": "metal",
+   "file": "bg/T048.webp",
+   "thumb": "thumbs/T048.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T049",
+   "name": "Thanh nhôm phay",
+   "group": "metal",
+   "file": "bg/T049.webp",
+   "thumb": "thumbs/T049.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T050",
+   "name": "Đồng xu lớn",
+   "group": "metal",
+   "file": "bg/T050.webp",
+   "thumb": "thumbs/T050.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T051",
+   "name": "Chuông gió kim loại",
+   "group": "metal",
+   "file": "bg/T051.webp",
+   "thumb": "thumbs/T051.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T052",
+   "name": "Khung dây vàng",
+   "group": "metal",
+   "file": "bg/T052.webp",
+   "thumb": "thumbs/T052.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T053",
+   "name": "Tấm thép gợn",
+   "group": "metal",
+   "file": "bg/T053.webp",
+   "thumb": "thumbs/T053.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T054",
+   "name": "Hạt kim loại",
+   "group": "metal",
+   "file": "bg/T054.webp",
+   "thumb": "thumbs/T054.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T055",
+   "name": "Lò xo đồng",
+   "group": "metal",
+   "file": "bg/T055.webp",
+   "thumb": "thumbs/T055.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T056",
+   "name": "Phù điêu bạc",
+   "group": "metal",
+   "file": "bg/T056.webp",
+   "thumb": "thumbs/T056.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T057",
+   "name": "Kim loại gấp",
+   "group": "metal",
+   "file": "bg/T057.webp",
+   "thumb": "thumbs/T057.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T058",
+   "name": "Đèn đồng treo",
+   "group": "metal",
+   "file": "bg/T058.webp",
+   "thumb": "thumbs/T058.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T059",
+   "name": "Vảy kim loại",
+   "group": "metal",
+   "file": "bg/T059.webp",
+   "thumb": "thumbs/T059.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T060",
+   "name": "Cánh turbine vàng",
+   "group": "metal",
+   "file": "bg/T060.webp",
+   "thumb": "thumbs/T060.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T061",
+   "name": "Cầu thang xoắn trắng",
+   "group": "architecture",
+   "file": "bg/T061.webp",
+   "thumb": "thumbs/T061.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T062",
+   "name": "Hành lang vòm",
+   "group": "architecture",
+   "file": "bg/T062.webp",
+   "thumb": "thumbs/T062.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T063",
+   "name": "Cửa sổ tròn",
+   "group": "architecture",
+   "file": "bg/T063.webp",
+   "thumb": "thumbs/T063.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T064",
+   "name": "Bậc thềm cong",
+   "group": "architecture",
+   "file": "bg/T064.webp",
+   "thumb": "thumbs/T064.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T065",
+   "name": "Cột La Mã hiện đại",
+   "group": "architecture",
+   "file": "bg/T065.webp",
+   "thumb": "thumbs/T065.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T066",
+   "name": "Mái vòm trần",
+   "group": "architecture",
+   "file": "bg/T066.webp",
+   "thumb": "thumbs/T066.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T067",
+   "name": "Hồ bơi sa mạc",
+   "group": "architecture",
+   "file": "bg/T067.webp",
+   "thumb": "thumbs/T067.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T068",
+   "name": "Bục triển lãm",
+   "group": "architecture",
+   "file": "bg/T068.webp",
+   "thumb": "thumbs/T068.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T069",
+   "name": "Tường cong",
+   "group": "architecture",
+   "file": "bg/T069.webp",
+   "thumb": "thumbs/T069.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T070",
+   "name": "Ban công tối giản",
+   "group": "architecture",
+   "file": "bg/T070.webp",
+   "thumb": "thumbs/T070.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T071",
+   "name": "Cầu cong",
+   "group": "architecture",
+   "file": "bg/T071.webp",
+   "thumb": "thumbs/T071.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T072",
+   "name": "Mê cung tường thấp",
+   "group": "architecture",
+   "file": "bg/T072.webp",
+   "thumb": "thumbs/T072.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T073",
+   "name": "Tháp nhỏ",
+   "group": "architecture",
+   "file": "bg/T073.webp",
+   "thumb": "thumbs/T073.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T074",
+   "name": "Cửa nối tiếp",
+   "group": "architecture",
+   "file": "bg/T074.webp",
+   "thumb": "thumbs/T074.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T075",
+   "name": "Sân trong",
+   "group": "architecture",
+   "file": "bg/T075.webp",
+   "thumb": "thumbs/T075.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T076",
+   "name": "Khung vòm cam",
+   "group": "architecture",
+   "file": "bg/T076.webp",
+   "thumb": "thumbs/T076.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T077",
+   "name": "Mái hiên gợn sóng",
+   "group": "architecture",
+   "file": "bg/T077.webp",
+   "thumb": "thumbs/T077.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T078",
+   "name": "Bậc thang lơ lửng",
+   "group": "architecture",
+   "file": "bg/T078.webp",
+   "thumb": "thumbs/T078.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T079",
+   "name": "Lỗ trần ánh sáng",
+   "group": "architecture",
+   "file": "bg/T079.webp",
+   "thumb": "thumbs/T079.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T080",
+   "name": "Kiến trúc khối hộp",
+   "group": "architecture",
+   "file": "bg/T080.webp",
+   "thumb": "thumbs/T080.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T081",
+   "name": "Lụa bay",
+   "group": "textile",
+   "file": "bg/T081.webp",
+   "thumb": "thumbs/T081.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T082",
+   "name": "Giấy xếp quạt",
+   "group": "textile",
+   "file": "bg/T082.webp",
+   "thumb": "thumbs/T082.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T083",
+   "name": "Hạc giấy",
+   "group": "textile",
+   "file": "bg/T083.webp",
+   "thumb": "thumbs/T083.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T084",
+   "name": "Cuộn giấy",
+   "group": "textile",
+   "file": "bg/T084.webp",
+   "thumb": "thumbs/T084.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T085",
+   "name": "Vải nhung xếp",
+   "group": "textile",
+   "file": "bg/T085.webp",
+   "thumb": "thumbs/T085.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T086",
+   "name": "Giấy cắt lớp",
+   "group": "textile",
+   "file": "bg/T086.webp",
+   "thumb": "thumbs/T086.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T087",
+   "name": "Ruy băng thắt nơ",
+   "group": "textile",
+   "file": "bg/T087.webp",
+   "thumb": "thumbs/T087.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T088",
+   "name": "Len cuộn",
+   "group": "textile",
+   "file": "bg/T088.webp",
+   "thumb": "thumbs/T088.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T089",
+   "name": "Rèm voan",
+   "group": "textile",
+   "file": "bg/T089.webp",
+   "thumb": "thumbs/T089.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T090",
+   "name": "Giấy nhàu",
+   "group": "textile",
+   "file": "bg/T090.webp",
+   "thumb": "thumbs/T090.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T091",
+   "name": "Thêu tay",
+   "group": "textile",
+   "file": "bg/T091.webp",
+   "thumb": "thumbs/T091.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T092",
+   "name": "Hoa giấy",
+   "group": "textile",
+   "file": "bg/T092.webp",
+   "thumb": "thumbs/T092.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T093",
+   "name": "Đệm phồng",
+   "group": "textile",
+   "file": "bg/T093.webp",
+   "thumb": "thumbs/T093.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T094",
+   "name": "Dây thừng",
+   "group": "textile",
+   "file": "bg/T094.webp",
+   "thumb": "thumbs/T094.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T095",
+   "name": "Giấy dó",
+   "group": "textile",
+   "file": "bg/T095.webp",
+   "thumb": "thumbs/T095.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T096",
+   "name": "Khăn gấp",
+   "group": "textile",
+   "file": "bg/T096.webp",
+   "thumb": "thumbs/T096.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T097",
+   "name": "Đèn lồng giấy",
+   "group": "textile",
+   "file": "bg/T097.webp",
+   "thumb": "thumbs/T097.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T098",
+   "name": "Vải dệt sóng",
+   "group": "textile",
+   "file": "bg/T098.webp",
+   "thumb": "thumbs/T098.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T099",
+   "name": "Bóng bay giấy",
+   "group": "textile",
+   "file": "bg/T099.webp",
+   "thumb": "thumbs/T099.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T100",
+   "name": "Nón lá cách điệu",
+   "group": "textile",
+   "file": "bg/T100.webp",
+   "thumb": "thumbs/T100.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T101",
+   "name": "Chip phát sáng",
+   "group": "tech",
+   "file": "bg/T101.webp",
+   "thumb": "thumbs/T101.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T102",
+   "name": "Cáp quang",
+   "group": "tech",
+   "file": "bg/T102.webp",
+   "thumb": "thumbs/T102.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T103",
+   "name": "Robot tay",
+   "group": "tech",
+   "file": "bg/T103.webp",
+   "thumb": "thumbs/T103.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T104",
+   "name": "Bàn phím cơ",
+   "group": "tech",
+   "file": "bg/T104.webp",
+   "thumb": "thumbs/T104.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T105",
+   "name": "Tai nghe",
+   "group": "tech",
+   "file": "bg/T105.webp",
+   "thumb": "thumbs/T105.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T106",
+   "name": "Máy ảnh",
+   "group": "tech",
+   "file": "bg/T106.webp",
+   "thumb": "thumbs/T106.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T107",
+   "name": "Ổ cứng mở",
+   "group": "tech",
+   "file": "bg/T107.webp",
+   "thumb": "thumbs/T107.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T108",
+   "name": "Mạng nơ-ron",
+   "group": "tech",
+   "file": "bg/T108.webp",
+   "thumb": "thumbs/T108.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T109",
+   "name": "Tín hiệu wifi",
+   "group": "tech",
+   "file": "bg/T109.webp",
+   "thumb": "thumbs/T109.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T110",
+   "name": "Màn hình nổi",
+   "group": "tech",
+   "file": "bg/T110.webp",
+   "thumb": "thumbs/T110.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T111",
+   "name": "Bảng mạch",
+   "group": "tech",
+   "file": "bg/T111.webp",
+   "thumb": "thumbs/T111.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T112",
+   "name": "Kính VR",
+   "group": "tech",
+   "file": "bg/T112.webp",
+   "thumb": "thumbs/T112.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T113",
+   "name": "Bóng đèn LED",
+   "group": "tech",
+   "file": "bg/T113.webp",
+   "thumb": "thumbs/T113.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T114",
+   "name": "Loa thông minh",
+   "group": "tech",
+   "file": "bg/T114.webp",
+   "thumb": "thumbs/T114.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T115",
+   "name": "Drone trắng",
+   "group": "tech",
+   "file": "bg/T115.webp",
+   "thumb": "thumbs/T115.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T116",
+   "name": "Điện thoại gập",
+   "group": "tech",
+   "file": "bg/T116.webp",
+   "thumb": "thumbs/T116.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T117",
+   "name": "Pin năng lượng",
+   "group": "tech",
+   "file": "bg/T117.webp",
+   "thumb": "thumbs/T117.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T118",
+   "name": "Dữ liệu dạng cột",
+   "group": "tech",
+   "file": "bg/T118.webp",
+   "thumb": "thumbs/T118.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T119",
+   "name": "Tay cầm game",
+   "group": "tech",
+   "file": "bg/T119.webp",
+   "thumb": "thumbs/T119.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T120",
+   "name": "Vệ tinh nhỏ",
+   "group": "tech",
+   "file": "bg/T120.webp",
+   "thumb": "thumbs/T120.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T121",
+   "name": "Khối Penrose",
+   "group": "geometry",
+   "file": "bg/T121.webp",
+   "thumb": "thumbs/T121.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T122",
+   "name": "Cầu lưới",
+   "group": "geometry",
+   "file": "bg/T122.webp",
+   "thumb": "thumbs/T122.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T123",
+   "name": "Bậc lục giác",
+   "group": "geometry",
+   "file": "bg/T123.webp",
+   "thumb": "thumbs/T123.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T124",
+   "name": "Vòng Möbius",
+   "group": "geometry",
+   "file": "bg/T124.webp",
+   "thumb": "thumbs/T124.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T125",
+   "name": "Chồng khối lập phương",
+   "group": "geometry",
+   "file": "bg/T125.webp",
+   "thumb": "thumbs/T125.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T126",
+   "name": "Kim tự tháp",
+   "group": "geometry",
+   "file": "bg/T126.webp",
+   "thumb": "thumbs/T126.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T127",
+   "name": "Đa diện sao",
+   "group": "geometry",
+   "file": "bg/T127.webp",
+   "thumb": "thumbs/T127.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T128",
+   "name": "Xoắn Fibonacci",
+   "group": "geometry",
+   "file": "bg/T128.webp",
+   "thumb": "thumbs/T128.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T129",
+   "name": "Trụ nghiêng",
+   "group": "geometry",
+   "file": "bg/T129.webp",
+   "thumb": "thumbs/T129.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T130",
+   "name": "Nửa cầu",
+   "group": "geometry",
+   "file": "bg/T130.webp",
+   "thumb": "thumbs/T130.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T131",
+   "name": "Lưới điểm 3D",
+   "group": "geometry",
+   "file": "bg/T131.webp",
+   "thumb": "thumbs/T131.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T132",
+   "name": "Hình nón",
+   "group": "geometry",
+   "file": "bg/T132.webp",
+   "thumb": "thumbs/T132.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T133",
+   "name": "Tam giác gấp",
+   "group": "geometry",
+   "file": "bg/T133.webp",
+   "thumb": "thumbs/T133.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T134",
+   "name": "Khối cầu cắt",
+   "group": "geometry",
+   "file": "bg/T134.webp",
+   "thumb": "thumbs/T134.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T135",
+   "name": "Vòng xoắn torus",
+   "group": "geometry",
+   "file": "bg/T135.webp",
+   "thumb": "thumbs/T135.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T136",
+   "name": "Khung lập phương",
+   "group": "geometry",
+   "file": "bg/T136.webp",
+   "thumb": "thumbs/T136.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T137",
+   "name": "Lăng trụ",
+   "group": "geometry",
+   "file": "bg/T137.webp",
+   "thumb": "thumbs/T137.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T138",
+   "name": "Bản lề hình học",
+   "group": "geometry",
+   "file": "bg/T138.webp",
+   "thumb": "thumbs/T138.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T139",
+   "name": "Mảnh ghép",
+   "group": "geometry",
+   "file": "bg/T139.webp",
+   "thumb": "thumbs/T139.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T140",
+   "name": "Bậc cầu thang Escher",
+   "group": "geometry",
+   "file": "bg/T140.webp",
+   "thumb": "thumbs/T140.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T141",
+   "name": "Đồi cát",
+   "group": "nature",
+   "file": "bg/T141.webp",
+   "thumb": "thumbs/T141.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T142",
+   "name": "Lá monstera",
+   "group": "nature",
+   "file": "bg/T142.webp",
+   "thumb": "thumbs/T142.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T143",
+   "name": "Sen hồng cam",
+   "group": "nature",
+   "file": "bg/T143.webp",
+   "thumb": "thumbs/T143.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T144",
+   "name": "Mây bông",
+   "group": "nature",
+   "file": "bg/T144.webp",
+   "thumb": "thumbs/T144.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T145",
+   "name": "Đá cuội",
+   "group": "nature",
+   "file": "bg/T145.webp",
+   "thumb": "thumbs/T145.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T146",
+   "name": "Cây bonsai",
+   "group": "nature",
+   "file": "bg/T146.webp",
+   "thumb": "thumbs/T146.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T147",
+   "name": "Cành mai",
+   "group": "nature",
+   "file": "bg/T147.webp",
+   "thumb": "thumbs/T147.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T148",
+   "name": "San hô",
+   "group": "nature",
+   "file": "bg/T148.webp",
+   "thumb": "thumbs/T148.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T149",
+   "name": "Bồ công anh",
+   "group": "nature",
+   "file": "bg/T149.webp",
+   "thumb": "thumbs/T149.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T150",
+   "name": "Mặt trời lặn",
+   "group": "nature",
+   "file": "bg/T150.webp",
+   "thumb": "thumbs/T150.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T151",
+   "name": "Thác nước",
+   "group": "nature",
+   "file": "bg/T151.webp",
+   "thumb": "thumbs/T151.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T152",
+   "name": "Núi tầng",
+   "group": "nature",
+   "file": "bg/T152.webp",
+   "thumb": "thumbs/T152.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T153",
+   "name": "Lông vũ",
+   "group": "nature",
+   "file": "bg/T153.webp",
+   "thumb": "thumbs/T153.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T154",
+   "name": "Cánh bướm",
+   "group": "nature",
+   "file": "bg/T154.webp",
+   "thumb": "thumbs/T154.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T155",
+   "name": "Trái cam",
+   "group": "nature",
+   "file": "bg/T155.webp",
+   "thumb": "thumbs/T155.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T156",
+   "name": "Xương rồng",
+   "group": "nature",
+   "file": "bg/T156.webp",
+   "thumb": "thumbs/T156.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T157",
+   "name": "Hoa cúc",
+   "group": "nature",
+   "file": "bg/T157.webp",
+   "thumb": "thumbs/T157.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T158",
+   "name": "Lúa chín",
+   "group": "nature",
+   "file": "bg/T158.webp",
+   "thumb": "thumbs/T158.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T159",
+   "name": "Tinh thể băng",
+   "group": "nature",
+   "file": "bg/T159.webp",
+   "thumb": "thumbs/T159.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T160",
+   "name": "Ruộng bậc thang",
+   "group": "nature",
+   "file": "bg/T160.webp",
+   "thumb": "thumbs/T160.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T161",
+   "name": "Giọt mật",
+   "group": "liquid",
+   "file": "bg/T161.webp",
+   "thumb": "thumbs/T161.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T162",
+   "name": "Sữa bắn",
+   "group": "liquid",
+   "file": "bg/T162.webp",
+   "thumb": "thumbs/T162.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T163",
+   "name": "Mực loang",
+   "group": "liquid",
+   "file": "bg/T163.webp",
+   "thumb": "thumbs/T163.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T164",
+   "name": "Bọt xà phòng",
+   "group": "liquid",
+   "file": "bg/T164.webp",
+   "thumb": "thumbs/T164.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T165",
+   "name": "Hạt bụi vàng",
+   "group": "liquid",
+   "file": "bg/T165.webp",
+   "thumb": "thumbs/T165.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T166",
+   "name": "Sóng sánh",
+   "group": "liquid",
+   "file": "bg/T166.webp",
+   "thumb": "thumbs/T166.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T167",
+   "name": "Giọt sương",
+   "group": "liquid",
+   "file": "bg/T167.webp",
+   "thumb": "thumbs/T167.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T168",
+   "name": "Khói mềm",
+   "group": "liquid",
+   "file": "bg/T168.webp",
+   "thumb": "thumbs/T168.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T169",
+   "name": "Nước cam",
+   "group": "liquid",
+   "file": "bg/T169.webp",
+   "thumb": "thumbs/T169.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T170",
+   "name": "Thạch dẻo",
+   "group": "liquid",
+   "file": "bg/T170.webp",
+   "thumb": "thumbs/T170.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T171",
+   "name": "Cát chảy",
+   "group": "liquid",
+   "file": "bg/T171.webp",
+   "thumb": "thumbs/T171.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T172",
+   "name": "Kem tươi",
+   "group": "liquid",
+   "file": "bg/T172.webp",
+   "thumb": "thumbs/T172.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T173",
+   "name": "Bong bóng nổi",
+   "group": "liquid",
+   "file": "bg/T173.webp",
+   "thumb": "thumbs/T173.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T174",
+   "name": "Socola trắng",
+   "group": "liquid",
+   "file": "bg/T174.webp",
+   "thumb": "thumbs/T174.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T175",
+   "name": "Gợn nước",
+   "group": "liquid",
+   "file": "bg/T175.webp",
+   "thumb": "thumbs/T175.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T176",
+   "name": "Hạt mưa",
+   "group": "liquid",
+   "file": "bg/T176.webp",
+   "thumb": "thumbs/T176.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T177",
+   "name": "Sơn trộn",
+   "group": "liquid",
+   "file": "bg/T177.webp",
+   "thumb": "thumbs/T177.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T178",
+   "name": "Hạt ngọc trai",
+   "group": "liquid",
+   "file": "bg/T178.webp",
+   "thumb": "thumbs/T178.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T179",
+   "name": "Bột màu",
+   "group": "liquid",
+   "file": "bg/T179.webp",
+   "thumb": "thumbs/T179.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T180",
+   "name": "Nến chảy",
+   "group": "liquid",
+   "file": "bg/T180.webp",
+   "thumb": "thumbs/T180.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T181",
+   "name": "Ghế tối giản",
+   "group": "studio",
+   "file": "bg/T181.webp",
+   "thumb": "thumbs/T181.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T182",
+   "name": "Đèn bàn",
+   "group": "studio",
+   "file": "bg/T182.webp",
+   "thumb": "thumbs/T182.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T183",
+   "name": "Sách mở",
+   "group": "studio",
+   "file": "bg/T183.webp",
+   "thumb": "thumbs/T183.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T184",
+   "name": "Đồng hồ cát",
+   "group": "studio",
+   "file": "bg/T184.webp",
+   "thumb": "thumbs/T184.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T185",
+   "name": "Bút máy",
+   "group": "studio",
+   "file": "bg/T185.webp",
+   "thumb": "thumbs/T185.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T186",
+   "name": "Cốc cà phê",
+   "group": "studio",
+   "file": "bg/T186.webp",
+   "thumb": "thumbs/T186.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T187",
+   "name": "Chậu cây",
+   "group": "studio",
+   "file": "bg/T187.webp",
+   "thumb": "thumbs/T187.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T188",
+   "name": "Gương tròn",
+   "group": "studio",
+   "file": "bg/T188.webp",
+   "thumb": "thumbs/T188.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T189",
+   "name": "Máy hát",
+   "group": "studio",
+   "file": "bg/T189.webp",
+   "thumb": "thumbs/T189.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T190",
+   "name": "Hộp quà",
+   "group": "studio",
+   "file": "bg/T190.webp",
+   "thumb": "thumbs/T190.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T191",
+   "name": "Bút chì",
+   "group": "studio",
+   "file": "bg/T191.webp",
+   "thumb": "thumbs/T191.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T192",
+   "name": "Ly thủy tinh",
+   "group": "studio",
+   "file": "bg/T192.webp",
+   "thumb": "thumbs/T192.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T193",
+   "name": "Kệ sách",
+   "group": "studio",
+   "file": "bg/T193.webp",
+   "thumb": "thumbs/T193.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T194",
+   "name": "Ống kính",
+   "group": "studio",
+   "file": "bg/T194.webp",
+   "thumb": "thumbs/T194.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T195",
+   "name": "Đàn ghi-ta",
+   "group": "studio",
+   "file": "bg/T195.webp",
+   "thumb": "thumbs/T195.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T196",
+   "name": "Xe đạp",
+   "group": "studio",
+   "file": "bg/T196.webp",
+   "thumb": "thumbs/T196.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T197",
+   "name": "Chuông",
+   "group": "studio",
+   "file": "bg/T197.webp",
+   "thumb": "thumbs/T197.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T198",
+   "name": "Quả địa cầu",
+   "group": "studio",
+   "file": "bg/T198.webp",
+   "thumb": "thumbs/T198.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T199",
+   "name": "Nến thơm",
+   "group": "studio",
+   "file": "bg/T199.webp",
+   "thumb": "thumbs/T199.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T200",
+   "name": "Vali",
+   "group": "studio",
+   "file": "bg/T200.webp",
+   "thumb": "thumbs/T200.webp",
    "focal": 0.55
   }
  ]
