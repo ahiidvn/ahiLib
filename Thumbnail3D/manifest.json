@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "groups": [
+  [
+   "porcelain",
+   "Sứ & Gốm"
+  ]
+ ],
+ "items": [
+  {
+   "id": "T001",
+   "name": "Hoa sứ nở tầng",
+   "group": "porcelain",
+   "file": "bg/T001.webp",
+   "thumb": "thumbs/T001.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T002",
+   "name": "Bình gốm xoắn",
+   "group": "porcelain",
+   "file": "bg/T002.webp",
+   "thumb": "thumbs/T002.webp",
+   "focal": 0.55
+  }
+ ]
+}
