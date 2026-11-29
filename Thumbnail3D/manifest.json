@@ -40,6 +40,18 @@
   [
    "studio",
    "Vật Thể Studio"
+  ],
+  [
+   "ai",
+   "AI"
+  ],
+  [
+   "code",
+   "Lập Trình"
+  ],
+  [
+   "web",
+   "Website"
   ]
  ],
  "items": [
@@ -1641,6 +1653,406 @@
    "group": "studio",
    "file": "bg/T200.webp",
    "thumb": "thumbs/T200.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T201",
+   "name": "Não pha lê",
+   "group": "ai",
+   "file": "bg/T201.webp",
+   "thumb": "thumbs/T201.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T202",
+   "name": "Chip AI",
+   "group": "ai",
+   "file": "bg/T202.webp",
+   "thumb": "thumbs/T202.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T203",
+   "name": "Robot thân thiện",
+   "group": "ai",
+   "file": "bg/T203.webp",
+   "thumb": "thumbs/T203.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T204",
+   "name": "Bong bóng trò chuyện",
+   "group": "ai",
+   "file": "bg/T204.webp",
+   "thumb": "thumbs/T204.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T205",
+   "name": "Ngôi sao AI",
+   "group": "ai",
+   "file": "bg/T205.webp",
+   "thumb": "thumbs/T205.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T206",
+   "name": "Mạng học sâu",
+   "group": "ai",
+   "file": "bg/T206.webp",
+   "thumb": "thumbs/T206.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T207",
+   "name": "Bàn tay chạm",
+   "group": "ai",
+   "file": "bg/T207.webp",
+   "thumb": "thumbs/T207.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T208",
+   "name": "Quả cầu trợ lý",
+   "group": "ai",
+   "file": "bg/T208.webp",
+   "thumb": "thumbs/T208.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T209",
+   "name": "AI vẽ tranh",
+   "group": "ai",
+   "file": "bg/T209.webp",
+   "thumb": "thumbs/T209.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T210",
+   "name": "Đồ thị tri thức",
+   "group": "ai",
+   "file": "bg/T210.webp",
+   "thumb": "thumbs/T210.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T211",
+   "name": "Mắt AI quét",
+   "group": "ai",
+   "file": "bg/T211.webp",
+   "thumb": "thumbs/T211.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T212",
+   "name": "Prompt phát sáng",
+   "group": "ai",
+   "file": "bg/T212.webp",
+   "thumb": "thumbs/T212.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T213",
+   "name": "Lõi dữ liệu",
+   "group": "ai",
+   "file": "bg/T213.webp",
+   "thumb": "thumbs/T213.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T214",
+   "name": "Robot mini làm việc",
+   "group": "ai",
+   "file": "bg/T214.webp",
+   "thumb": "thumbs/T214.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T215",
+   "name": "Tia ý tưởng",
+   "group": "ai",
+   "file": "bg/T215.webp",
+   "thumb": "thumbs/T215.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T216",
+   "name": "Mô hình ngôn ngữ",
+   "group": "ai",
+   "file": "bg/T216.webp",
+   "thumb": "thumbs/T216.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T217",
+   "name": "Nhận diện khuôn mặt cách điệu",
+   "group": "ai",
+   "file": "bg/T217.webp",
+   "thumb": "thumbs/T217.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T218",
+   "name": "Máy chủ AI",
+   "group": "ai",
+   "file": "bg/T218.webp",
+   "thumb": "thumbs/T218.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T219",
+   "name": "Mạch cảm biến",
+   "group": "ai",
+   "file": "bg/T219.webp",
+   "thumb": "thumbs/T219.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T220",
+   "name": "Bộ não lắp ghép",
+   "group": "ai",
+   "file": "bg/T220.webp",
+   "thumb": "thumbs/T220.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T221",
+   "name": "Dấu ngoặc nhọn",
+   "group": "code",
+   "file": "bg/T221.webp",
+   "thumb": "thumbs/T221.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T222",
+   "name": "Thẻ HTML",
+   "group": "code",
+   "file": "bg/T222.webp",
+   "thumb": "thumbs/T222.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T223",
+   "name": "Bàn phím lập trình",
+   "group": "code",
+   "file": "bg/T223.webp",
+   "thumb": "thumbs/T223.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T224",
+   "name": "Màn hình code",
+   "group": "code",
+   "file": "bg/T224.webp",
+   "thumb": "thumbs/T224.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T225",
+   "name": "Cửa sổ terminal",
+   "group": "code",
+   "file": "bg/T225.webp",
+   "thumb": "thumbs/T225.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T226",
+   "name": "Nhánh Git",
+   "group": "code",
+   "file": "bg/T226.webp",
+   "thumb": "thumbs/T226.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T227",
+   "name": "Khối lệnh",
+   "group": "code",
+   "file": "bg/T227.webp",
+   "thumb": "thumbs/T227.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T228",
+   "name": "Bug được bắt",
+   "group": "code",
+   "file": "bg/T228.webp",
+   "thumb": "thumbs/T228.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T229",
+   "name": "Bánh răng API",
+   "group": "code",
+   "file": "bg/T229.webp",
+   "thumb": "thumbs/T229.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T230",
+   "name": "Cơ sở dữ liệu",
+   "group": "code",
+   "file": "bg/T230.webp",
+   "thumb": "thumbs/T230.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T231",
+   "name": "Đám mây máy chủ",
+   "group": "code",
+   "file": "bg/T231.webp",
+   "thumb": "thumbs/T231.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T232",
+   "name": "Container",
+   "group": "code",
+   "file": "bg/T232.webp",
+   "thumb": "thumbs/T232.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T233",
+   "name": "Dòng chảy dữ liệu",
+   "group": "code",
+   "file": "bg/T233.webp",
+   "thumb": "thumbs/T233.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T234",
+   "name": "Thuật toán cây",
+   "group": "code",
+   "file": "bg/T234.webp",
+   "thumb": "thumbs/T234.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T235",
+   "name": "Vòng lặp",
+   "group": "code",
+   "file": "bg/T235.webp",
+   "thumb": "thumbs/T235.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T236",
+   "name": "Laptop lập trình viên",
+   "group": "code",
+   "file": "bg/T236.webp",
+   "thumb": "thumbs/T236.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T237",
+   "name": "Ly cà phê & code",
+   "group": "code",
+   "file": "bg/T237.webp",
+   "thumb": "thumbs/T237.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T238",
+   "name": "Mô-đun ghép",
+   "group": "code",
+   "file": "bg/T238.webp",
+   "thumb": "thumbs/T238.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T239",
+   "name": "Trình biên dịch",
+   "group": "code",
+   "file": "bg/T239.webp",
+   "thumb": "thumbs/T239.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T240",
+   "name": "Khóa bảo mật",
+   "group": "code",
+   "file": "bg/T240.webp",
+   "thumb": "thumbs/T240.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T241",
+   "name": "Cửa sổ trình duyệt",
+   "group": "web",
+   "file": "bg/T241.webp",
+   "thumb": "thumbs/T241.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T242",
+   "name": "Bố cục lưới web",
+   "group": "web",
+   "file": "bg/T242.webp",
+   "thumb": "thumbs/T242.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T243",
+   "name": "Thiết kế responsive",
+   "group": "web",
+   "file": "bg/T243.webp",
+   "thumb": "thumbs/T243.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T244",
+   "name": "Bảng màu UI",
+   "group": "web",
+   "file": "bg/T244.webp",
+   "thumb": "thumbs/T244.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T245",
+   "name": "Con trỏ & nút bấm",
+   "group": "web",
+   "file": "bg/T245.webp",
+   "thumb": "thumbs/T245.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T246",
+   "name": "Biểu tượng SEO",
+   "group": "web",
+   "file": "bg/T246.webp",
+   "thumb": "thumbs/T246.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T247",
+   "name": "Trang blog",
+   "group": "web",
+   "file": "bg/T247.webp",
+   "thumb": "thumbs/T247.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T248",
+   "name": "Tốc độ tải trang",
+   "group": "web",
+   "file": "bg/T248.webp",
+   "thumb": "thumbs/T248.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T249",
+   "name": "Liên kết & tên miền",
+   "group": "web",
+   "file": "bg/T249.webp",
+   "thumb": "thumbs/T249.webp",
+   "focal": 0.55
+  },
+  {
+   "id": "T250",
+   "name": "Wireframe",
+   "group": "web",
+   "file": "bg/T250.webp",
+   "thumb": "thumbs/T250.webp",
    "focal": 0.55
   }
  ]

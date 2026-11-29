@@ -1,4 +1,4 @@
-# Thumbnail3D – thư viện nền cho Thumbnail Studio Light Pro
-Ứng dụng đọc `manifest.json` từ https://cdn.jsdelivr.net/gh/ahiidvn/ahiLib@main/Thumbnail3D/
-Thêm nền: lưu ảnh vào `source/` theo ID (ví dụ `source/T043.png`, thứ tự theo `prompts-200.json`), chạy `python build_library.py`, rồi commit `bg/`, `thumbs/`, `manifest.json`.
-jsDelivr có thể cache tới 12 giờ; dùng purge.jsdelivr.net để cập nhật ngay.
+# Thumbnail3D – gói mở rộng AI / Lập Trình / Website (T201–T250)
+Gói tách rời, ID nối tiếp sau T200. Upload `bg/` và `thumbs/` vào cùng thư mục `ahiLib/Thumbnail3D` (không trùng tên tệp cũ).
+Ứng dụng chỉ đọc `manifest.json`, nên cần gộp: `python merge_manifest.py ../Thumbnail3D/manifest.json`, rồi upload `manifest.json` đã gộp.
+Thêm ảnh: lưu vào `source/T2xx.png` → `python build_ext.py` → gộp lại.
