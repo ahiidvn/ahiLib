@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T07:32:01.419330+07:00",
+  "updatedAt": "2026-11-29T15:01:44.318828+07:00",
   "items": [
     {
       "title": "Hai công ty AI lớn nhất thế giới OpenAI và Anthropic đang cạnh tranh ra sao?",
@@ -11,6 +11,36 @@
       "summary": "OpenAI mở ra kỷ nguyên AI agent với ChatGPT nhưng sau đó bị startup ra đời sau 6 năm là Anthropic vượt mặt với AI Claude.",
       "image": "",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "Tròn 4 năm ChatGPT ra đời: Có 1,2 tỉ người dùng nhưng đang bị Claude vượt mặt",
+      "url": "https://thanhnien.vn/tron-4-nam-chatgpt-ra-doi-co-12-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat-185261129074720162.htm",
+      "at": 1795915500000,
+      "topic": "ai",
+      "score": 18,
+      "summary": "ChatGPT từng gây cú sốc cách đây 4 năm, mỗi tuần ứng dụng vẫn có 1,2 tỉ người dùng nhưng vị thế dẫn đầu đang bị đe dọa bởi AI Claude.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "GPT-6 của OpenAI tiến vào lĩnh vực thiết kế protein",
+      "url": "https://thanhnien.vn/gpt-6-cua-openai-tien-vao-linh-vuc-thiet-ke-protein-185261129105738798.htm",
+      "at": 1795927260000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "OpenAI công bố kết quả nghiên cứu cho thấy GPT-6 có khả năng thiết kế protein mới, mở rộng ứng dụng của AI đa dụng trong lĩnh vực sinh học.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Startup bỏ kiểm tra tuyển dụng tại nhà vì ứng viên lạm dụng AI",
+      "url": "https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html",
+      "at": 1795932927000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Startup Mỹ Warp hiện tuyển dụng thông qua phỏng vấn trực tiếp và bỏ bài kiểm tra tại nhà vì ứng viên phụ thuộc vào AI, tạo ra các sản phẩm \"y hệt nhau\".",
+      "image": "thumbs/d575b77cfc0ee3036a99dac5.webp",
+      "source": "VnExpress"
     }
   ]
 }
