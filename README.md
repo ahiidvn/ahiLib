@@ -44,4 +44,4 @@ Mọi đóng góp nhằm cải thiện thư viện đều được hoan nghênh:
 
 ## Giấy phép (License)
 
-Bản quyền thuộc về **ahiidvn**. Vui lòng xem tệp `LICENSE` (nếu có) để biết thêm chi tiết về quyền sử dụng.
+Bản quyền thuộc về **ahiidvn**. Vui lòng xem tệp `LICENSE` để biết thêm chi tiết về quyền sử dụng.
