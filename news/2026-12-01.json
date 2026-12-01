@@ -1,7 +1,17 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T06:47:01.011600+07:00",
+  "updatedAt": "2026-12-01T10:44:15.717502+07:00",
   "items": [
+    {
+      "title": "9 chủ đề nhạy cảm không nên hỏi ChatGPT",
+      "url": "https://thanhnien.vn/9-chu-de-nhay-cam-khong-nen-hoi-chatgpt-185261129155652663.htm",
+      "at": 1796095800000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Dù có thể giải đáp hàng tỉ câu hỏi mỗi ngày, ChatGPT vẫn dễ đưa ra thông tin sai lệch hoặc gây rủi ro bảo mật trước các chủ đề nhạy cảm.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Làng người già ở Trung Quốc thu hút nhân tài AI",
       "url": "https://vnexpress.net/lang-nguoi-gia-o-trung-quoc-thu-hut-nhan-tai-ai-5150632.html",
