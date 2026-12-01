@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T14:02:44.636707+07:00",
+  "updatedAt": "2026-12-01T17:24:26.785813+07:00",
   "items": [
     {
       "title": "Cadence gia nhập Sứ mệnh Genesis: AI vào cuộc để nhân đôi năng suất khoa học Mỹ",
@@ -11,6 +11,16 @@
       "summary": "Tập đoàn công nghệ Cadence (Mỹ) vừa chính thức trở thành thành viên Liên minh Sứ mệnh Genesis của Bộ Năng lượng Mỹ (DOE), chương trình dùng trí tuệ nhân tạo (AI) với mục tiêu tăng gấp đôi năng suất và tầm ảnh hưởng của khoa học, kỹ thuật Mỹ trong vòng 10 năm.",
       "image": "",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "Mô hình OpenAI có thể giải mã một bí ẩn lịch sử",
+      "url": "https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html",
+      "at": 1796098388000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "ChatGPT 6.2 Astra được sử dụng để xác định danh tính một họa sĩ vô danh, mở ra đột phá trong lĩnh vực \"không mang tính xác định\".",
+      "image": "thumbs/17b28c4497996250be47b6f0.webp",
+      "source": "VnExpress"
     },
     {
       "title": "9 chủ đề nhạy cảm không nên hỏi ChatGPT",
@@ -31,6 +41,16 @@
       "summary": "Nhiều địa phương nông thôn tại Trung Quốc đang lột xác thành trung tâm thu hút nhân tài AI với các chính sách ưu đãi nhằm thúc đẩy kinh tế và tạo không gian làm việc cho lao động công nghệ.",
       "image": "thumbs/2847114d52ac9614a8f6d6a5.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Tranh cãi về tin đồn 'ổ khóa' bảo vệ internet RSA-2048 bị AI giải mã",
+      "url": "https://thanhnien.vn/tranh-cai-ve-tin-don-o-khoa-bao-ve-internet-rsa-2048-bi-ai-giai-ma-185261201115622461.htm",
+      "at": 1796112240000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Tỉ phú Elon Musk và một số người nói đã nghe tin về việc thuật toán mã hóa quan trọng bậc nhất của internet suốt 50 năm qua là RSA-2048 đã bị phá nhưng số khác hoài nghi, đòi bằng chứng cụ thể.",
+      "image": "",
+      "source": "Thanh Niên"
     }
   ]
 }
