@@ -1,7 +1,17 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T17:24:26.785813+07:00",
+  "updatedAt": "2026-12-01T20:00:42.166881+07:00",
   "items": [
+    {
+      "title": "Nền tảng AI Việt giúp robot tự vận hành trong tòa nhà",
+      "url": "https://vnexpress.net/nen-tang-ai-viet-giup-robot-tu-van-hanh-trong-toa-nha-5150742.html",
+      "at": 1796124423000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "R2R - AI Robotics Control System, nền tảng phần mềm do SoftWorld Vietnam phát triển, giúp kết nối và điều phối robot với thang máy cùng các hệ thống quản trị trong tòa nhà.",
+      "image": "thumbs/611aeba2d4f3dfe818f9547f.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Cadence gia nhập Sứ mệnh Genesis: AI vào cuộc để nhân đôi năng suất khoa học Mỹ",
       "url": "https://thanhnien.vn/cadence-gia-nhap-su-menh-genesis-ai-vao-cuoc-de-nhan-doi-nang-suat-khoa-hoc-my-185261201114422944.htm",
@@ -13,6 +23,26 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "CEO Anthropic: 'Cần giảm tốc để AI đi theo hướng an toàn'",
+      "url": "https://vnexpress.net/ceo-anthropic-can-giam-toc-de-ai-di-theo-huong-an-toan-5151003.html",
+      "at": 1796126400000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Trong bài luận hơn 4.300 từ, CEO Anthropic Dario Amodei đánh giá quá trình phát triển AI đang ở mức nguy hiểm, đồng thời kêu gọi kìm hãm.",
+      "image": "thumbs/86a8d9c0304e6f6e26470c78.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Vanuatu muốn học hỏi Việt Nam về AI, công nghệ số",
+      "url": "https://vnexpress.net/vanuatu-muon-hoc-hoi-viet-nam-ve-ai-cong-nghe-so-5150895.html",
+      "at": 1796099137000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Thủ tướng Vanuatu Jotham Napat đề xuất hai nước hợp tác nghiên cứu, phát triển hạ tầng số, đào tạo nhân lực và chia sẻ kinh nghiệm phát triển, ứng dụng AI.",
+      "image": "thumbs/e2a267b679685810fc079dba.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "Mô hình OpenAI có thể giải mã một bí ẩn lịch sử",
       "url": "https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html",
       "at": 1796098388000,
@@ -21,36 +51,6 @@
       "summary": "ChatGPT 6.2 Astra được sử dụng để xác định danh tính một họa sĩ vô danh, mở ra đột phá trong lĩnh vực \"không mang tính xác định\".",
       "image": "thumbs/17b28c4497996250be47b6f0.webp",
       "source": "VnExpress"
-    },
-    {
-      "title": "9 chủ đề nhạy cảm không nên hỏi ChatGPT",
-      "url": "https://thanhnien.vn/9-chu-de-nhay-cam-khong-nen-hoi-chatgpt-185261129155652663.htm",
-      "at": 1796095800000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Dù có thể giải đáp hàng tỉ câu hỏi mỗi ngày, ChatGPT vẫn dễ đưa ra thông tin sai lệch hoặc gây rủi ro bảo mật trước các chủ đề nhạy cảm.",
-      "image": "",
-      "source": "Thanh Niên"
-    },
-    {
-      "title": "Làng người già ở Trung Quốc thu hút nhân tài AI",
-      "url": "https://vnexpress.net/lang-nguoi-gia-o-trung-quoc-thu-hut-nhan-tai-ai-5150632.html",
-      "at": 1796076000000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Nhiều địa phương nông thôn tại Trung Quốc đang lột xác thành trung tâm thu hút nhân tài AI với các chính sách ưu đãi nhằm thúc đẩy kinh tế và tạo không gian làm việc cho lao động công nghệ.",
-      "image": "thumbs/2847114d52ac9614a8f6d6a5.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "Tranh cãi về tin đồn 'ổ khóa' bảo vệ internet RSA-2048 bị AI giải mã",
-      "url": "https://thanhnien.vn/tranh-cai-ve-tin-don-o-khoa-bao-ve-internet-rsa-2048-bi-ai-giai-ma-185261201115622461.htm",
-      "at": 1796112240000,
-      "topic": "ai",
-      "score": 6,
-      "summary": "Tỉ phú Elon Musk và một số người nói đã nghe tin về việc thuật toán mã hóa quan trọng bậc nhất của internet suốt 50 năm qua là RSA-2048 đã bị phá nhưng số khác hoài nghi, đòi bằng chứng cụ thể.",
-      "image": "",
-      "source": "Thanh Niên"
     }
   ]
 }
