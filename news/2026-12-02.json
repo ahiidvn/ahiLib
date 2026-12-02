@@ -1,7 +1,27 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T11:02:45.041576+07:00",
+  "updatedAt": "2026-12-02T14:01:18.673407+07:00",
   "items": [
+    {
+      "title": "Startup AI tỷ USD bán dữ liệu người dùng sau phá sản",
+      "url": "https://vnexpress.net/startup-ai-ty-usd-ban-du-lieu-nguoi-dung-sau-pha-san-5151292.html",
+      "at": 1796191200000,
+      "topic": "ai",
+      "score": 12,
+      "summary": "Character.AI, startup phát triển chatbot AI từng được định giá hơn một tỷ USD, rao bán dữ liệu người dùng và hiện nhận đề nghị 10 triệu USD.",
+      "image": "thumbs/fedb53ae076ae48db63f7d5d.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Apple cáo buộc OpenAI đánh cắp 481 bí mật thương mại",
+      "url": "https://vnexpress.net/apple-cao-buoc-openai-danh-cap-481-bi-mat-thuong-mai-5151193.html",
+      "at": 1796184000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Trong bản bổ sung đơn kiện, Apple nói OpenAI chiếm đoạt hàng trăm bí mật thương mại thông qua cựu nhân viên của hãng, nhất là cựu lãnh đạo thiết kế Tang Tan.",
+      "image": "thumbs/e4f4d3d5bea562e1d9a9f2ea.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Google đăng ký bằng sáng chế kênh truyền hình AI",
       "url": "https://thanhnien.vn/google-dang-ky-bang-sang-che-kenh-truyen-hinh-ai-185261202080144932.htm",
