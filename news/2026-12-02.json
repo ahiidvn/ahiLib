@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T19:52:28.290279+07:00",
+  "updatedAt": "2026-12-03T04:47:10.456238+07:00",
   "items": [
     {
       "title": "Startup AI tỷ USD bán dữ liệu người dùng sau phá sản",
@@ -11,6 +11,16 @@
       "summary": "Character.AI, startup phát triển chatbot AI từng được định giá hơn một tỷ USD, rao bán dữ liệu người dùng và hiện nhận đề nghị 10 triệu USD.",
       "image": "thumbs/fedb53ae076ae48db63f7d5d.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Phần mềm gián điệp qua mặt App Store suốt nửa năm",
+      "url": "https://thanhnien.vn/phan-mem-gian-diep-qua-mat-app-store-suot-nua-nam-185261202142532654.htm",
+      "at": 1796217480000,
+      "topic": "code",
+      "score": 8,
+      "summary": "Phần mềm gián điệp UltraMob khai thác lỗ hổng iOS qua ứng dụng MySupport, đồng thời phát tán tệp APK giả mạo để chiếm quyền kiểm soát điện thoại Android.",
+      "image": "",
+      "source": "Thanh Niên"
     },
     {
       "title": "Apple cáo buộc OpenAI đánh cắp 481 bí mật thương mại",
@@ -40,16 +50,6 @@
       "score": 8,
       "summary": "Nhiều công ty an ninh mạng hiện quá tải, phải từ chối hỗ trợ nạn nhân trong bối cảnh các cuộc tấn công bằng trí tuệ nhân tạo gia tăng.",
       "image": "thumbs/8a366303b075eb9cbc382414.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "AI có thể chinh phục vật lý sau toán học?",
-      "url": "https://vnexpress.net/ai-co-the-chinh-phuc-vat-ly-sau-toan-hoc-5150924.html",
-      "at": 1796144400000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Cộng đồng vật lý đang đón nhận AI với nhiều phản ứng trái ngược sau khi các mô hình tiên tiến tạo ra nhiều đột phá làm chao đảo giới toán học.",
-      "image": "thumbs/fb2264f1f9ea53b766440543.webp",
       "source": "VnExpress"
     }
   ]
