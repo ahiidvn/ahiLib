@@ -1,7 +1,27 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T07:26:28.818962+07:00",
+  "updatedAt": "2026-12-02T11:02:45.041576+07:00",
   "items": [
+    {
+      "title": "Google đăng ký bằng sáng chế kênh truyền hình AI",
+      "url": "https://thanhnien.vn/google-dang-ky-bang-sang-che-kenh-truyen-hinh-ai-185261202080144932.htm",
+      "at": 1796182860000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Google đề xuất mô hình truyền hình cá nhân hóa bằng AI, trong đó người xem có thể trở thành nhân vật chính của các chương trình được tạo riêng dựa trên sở thích và dữ liệu cá nhân.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Giới an ninh mạng kiệt sức vì AI",
+      "url": "https://vnexpress.net/gioi-an-ninh-mang-kiet-suc-vi-ai-5151057.html",
+      "at": 1796162400000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Nhiều công ty an ninh mạng hiện quá tải, phải từ chối hỗ trợ nạn nhân trong bối cảnh các cuộc tấn công bằng trí tuệ nhân tạo gia tăng.",
+      "image": "thumbs/8a366303b075eb9cbc382414.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "AI có thể chinh phục vật lý sau toán học?",
       "url": "https://vnexpress.net/ai-co-the-chinh-phuc-vat-ly-sau-toan-hoc-5150924.html",
