@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T07:44:09.562322+07:00",
+  "updatedAt": "2026-12-03T11:23:45.953445+07:00",
   "items": [
     {
       "title": "Trải nghiệm loạt tính năng AI trên ColorOS 17 của Oppo",
@@ -11,6 +11,26 @@
       "summary": "Hệ điều hành ColorOS 17 của Oppo nâng cấp mạnh về AI ở cấp độ hệ thống với tác nhân AI, chỉnh sửa hình ảnh nhưng cần thời gian làm quen với cách sử dụng.",
       "image": "thumbs/9c84a409b9c9616749abbdf9.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Google phát triển tính năng ngoại tuyến cho Gemini",
+      "url": "https://vnexpress.net/google-phat-trien-tinh-nang-ngoai-tuyen-cho-gemini-5151638.html",
+      "at": 1796270400000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Google được cho là đang phát triển tính năng để người dùng có thể xem lại các cuộc trò chuyện, hình ảnh hoặc ghi âm từ Gemini ngay cả khi điện thoại không kết nối mạng.",
+      "image": "thumbs/62c6cda0b51a36b7a414c536.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Nguyên Chủ tịch Google Eric Schmidt làm giám khảo tìm kiếm giải pháp AI cho Việt Nam",
+      "url": "https://thanhnien.vn/nguyen-chu-tich-google-eric-schmidt-lam-giam-khao-tim-kiem-giai-phap-ai-cho-viet-nam-1852612022318528.htm",
+      "at": 1796261160000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Nguyên Chủ tịch kiêm Tổng giám đốc Google Eric Schmidt tham gia Hội đồng Chung khảo giải thưởng Âu Lạc Grand Prize 2026, cùng tìm kiếm và thúc đẩy giải pháp AI do người Việt làm chủ, phục vụ sản xuất và nghiên cứu khoa học.",
+      "image": "",
+      "source": "Thanh Niên"
     }
   ]
 }
