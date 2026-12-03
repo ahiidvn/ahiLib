@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T11:23:45.953445+07:00",
+  "updatedAt": "2026-12-03T14:13:32.796573+07:00",
   "items": [
     {
       "title": "Trải nghiệm loạt tính năng AI trên ColorOS 17 của Oppo",
@@ -10,6 +10,26 @@
       "score": 10,
       "summary": "Hệ điều hành ColorOS 17 của Oppo nâng cấp mạnh về AI ở cấp độ hệ thống với tác nhân AI, chỉnh sửa hình ảnh nhưng cần thời gian làm quen với cách sử dụng.",
       "image": "thumbs/9c84a409b9c9616749abbdf9.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "'Nhiều doanh nghiệp Việt thận trọng với AI'",
+      "url": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html",
+      "at": 1796275254000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "PGS Phan Thị Thục Anh cho biết, khảo sát hơn 1.500 doanh nghiệp trong năm 2026, phần lớn đang cân nhắc hoặc chưa có ý định dùng AI.",
+      "image": "thumbs/4baa438f819f3b5c237dbb81.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Mũi khoan mạch PCB - 'đấu trường' mới của Trung Quốc thời AI",
+      "url": "https://vnexpress.net/mui-khoan-mach-pcb-dau-truong-moi-cua-trung-quoc-thoi-ai-5151459.html",
+      "at": 1796274000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Trung Quốc đang chạy đua chiếm ưu thế trên thị trường mũi khoan siêu nhỏ, khi độ phức tạp bo mạch PCB phục vụ chip AI tăng vọt.",
+      "image": "thumbs/72ce4a530b77a5fe6a59b1d4.webp",
       "source": "VnExpress"
     },
     {
