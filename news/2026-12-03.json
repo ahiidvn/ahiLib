@@ -1,7 +1,17 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T14:13:32.796573+07:00",
+  "updatedAt": "2026-12-03T17:30:02.786857+07:00",
   "items": [
+    {
+      "title": "OpenAI bắt đầu làm khó người dùng ChatGPT miễn phí",
+      "url": "https://thanhnien.vn/openai-bat-dau-lam-kho-nguoi-dung-chatgpt-mien-phi-185261203155345599.htm",
+      "at": 1796293440000,
+      "topic": "ai",
+      "score": 14,
+      "summary": "ChatGPT tự động lưu tài liệu và hình ảnh vào Thư viện, khiến dung lượng miễn phí có thể nhanh chóng cạn kiệt nếu không dọn dẹp.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Trải nghiệm loạt tính năng AI trên ColorOS 17 của Oppo",
       "url": "https://vnexpress.net/trai-nghiem-loat-tinh-nang-ai-tren-coloros-17-cua-oppo-5151368.html",
@@ -41,16 +51,6 @@
       "summary": "Google được cho là đang phát triển tính năng để người dùng có thể xem lại các cuộc trò chuyện, hình ảnh hoặc ghi âm từ Gemini ngay cả khi điện thoại không kết nối mạng.",
       "image": "thumbs/62c6cda0b51a36b7a414c536.webp",
       "source": "VnExpress"
-    },
-    {
-      "title": "Nguyên Chủ tịch Google Eric Schmidt làm giám khảo tìm kiếm giải pháp AI cho Việt Nam",
-      "url": "https://thanhnien.vn/nguyen-chu-tich-google-eric-schmidt-lam-giam-khao-tim-kiem-giai-phap-ai-cho-viet-nam-1852612022318528.htm",
-      "at": 1796261160000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Nguyên Chủ tịch kiêm Tổng giám đốc Google Eric Schmidt tham gia Hội đồng Chung khảo giải thưởng Âu Lạc Grand Prize 2026, cùng tìm kiếm và thúc đẩy giải pháp AI do người Việt làm chủ, phục vụ sản xuất và nghiên cứu khoa học.",
-      "image": "",
-      "source": "Thanh Niên"
     }
   ]
 }
