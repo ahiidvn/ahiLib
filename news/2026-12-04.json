@@ -1,7 +1,27 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T10:32:03.020859+07:00",
+  "updatedAt": "2026-12-04T12:49:51.745454+07:00",
   "items": [
+    {
+      "title": "AI khiến thế giới 'mất ngủ' về an ninh hậu lượng tử",
+      "url": "https://thanhnien.vn/ai-khien-the-gioi-mat-ngu-ve-an-ninh-hau-luong-tu-185261202115908728.htm",
+      "at": 1796356860000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Những thông báo trong đêm liên tục được các công ty lớn như Google, Apple, Microsoft và cả OpenAI, Anthropic gửi đi với cùng một thông điệp làm dấy lên nhiều lo ngại về sự an toàn của thuật toán bảo mật trước sức mạnh của AI.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Startup AI của 'quái kiệt' Lê Viết Quốc gọi vốn 1,2 tỷ USD",
+      "url": "https://vnexpress.net/startup-ai-cua-quai-kiet-le-viet-quoc-goi-von-1-2-ty-usd-5152201.html",
+      "at": 1796356800000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Discovery Loop, startup AI do nhà khoa học Lê Viết Quốc đồng sáng lập, huy động 1,2 tỷ USD ở vòng gọi vốn hạt giống, sau bốn tháng thành lập.",
+      "image": "thumbs/471aaffdcbff794163e73989.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Mỹ cảnh báo nguy cơ AI bẻ khóa hệ thống mã hóa toàn cầu",
       "url": "https://vnexpress.net/my-canh-bao-nguy-co-ai-be-khoa-he-thong-ma-hoa-toan-cau-5152106.html",
@@ -9,7 +29,7 @@
       "topic": "ai",
       "score": 6,
       "summary": "Cơ quan An ninh Quốc gia Mỹ (NSA) phát cảnh báo nghiêm trọng sau phát hiện từ Anthropic, thúc giục tổ chức và công ty công nghệ chuyển đổi khẩn cấp sang chuẩn mã hóa hậu lượng tử.",
-      "image": "thumbs/9c5b451c84b3dfb68e43801d.webp",
+      "image": "thumbs/908c1d36f9e8e6eafccccae2.webp",
       "source": "VnExpress"
     }
   ]
