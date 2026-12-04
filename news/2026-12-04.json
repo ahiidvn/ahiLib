@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T15:55:58.962641+07:00",
+  "updatedAt": "2026-12-04T18:50:59.934379+07:00",
   "items": [
     {
       "title": "AI khiến thế giới 'mất ngủ' về an ninh hậu lượng tử",
@@ -13,6 +13,16 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "Jensen Huang coi hành vi 'chưng cất' AI là cạnh tranh",
+      "url": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
+      "at": 1796382000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "CEO Nvidia Jensen Huang cho rằng các công ty phát triển AI đều sẽ \"chưng cất\" mô hình sản phẩm đối thủ ở \"mức độ nào đó\".",
+      "image": "thumbs/3eadc967f0732afd0d87c1ba.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "Startup AI của 'quái kiệt' Lê Viết Quốc gọi vốn 1,2 tỷ USD",
       "url": "https://vnexpress.net/startup-ai-cua-quai-kiet-le-viet-quoc-goi-von-1-2-ty-usd-5152201.html",
       "at": 1796356800000,
@@ -20,6 +30,16 @@
       "score": 8,
       "summary": "Discovery Loop, startup AI do nhà khoa học Lê Viết Quốc đồng sáng lập, huy động 1,2 tỷ USD ở vòng gọi vốn hạt giống, sau bốn tháng thành lập.",
       "image": "thumbs/471aaffdcbff794163e73989.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Nguyên lãnh đạo Google tham gia chấm giải AI 26 tỷ đồng",
+      "url": "https://vnexpress.net/nguyen-lanh-dao-google-tham-gia-cham-giai-ai-26-ty-dong-5152451.html",
+      "at": 1796376600000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Nguyên Chủ tịch kiêm CEO Google Eric Schmidt cùng các lãnh đạo công nghệ và đầu tư tham gia chấm giải tại Giải thưởng Âu Lạc Grand Prize 2026.",
+      "image": "thumbs/5b5610d4a5cd3522c678a065.webp",
       "source": "VnExpress"
     },
     {
