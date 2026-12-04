@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-05T03:39:58.854908+07:00",
+  "updatedAt": "2026-12-05T06:44:14.307161+07:00",
   "items": [
     {
       "title": "AI khiến thế giới 'mất ngủ' về an ninh hậu lượng tử",
@@ -13,13 +13,23 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "Startup dùng AI xác định giới tính phôi gà nhận thưởng 160 triệu đồng",
+      "url": "https://vnexpress.net/startup-dung-ai-xac-dinh-gioi-tinh-phoi-ga-nhan-thuong-160-trieu-dong-5152520.html",
+      "at": 1796400000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "EggVision ứng dụng trí tuệ nhân tạo xác định giới tính phôi gà từ ngày ấp thứ tư, không phá vỏ trứng, giành giải nhất bảng B cuộc thi khởi nghiệp nông nghiệp công nghệ cao TP HCM.",
+      "image": "thumbs/3ae9f12dc1d28dce9b355dfa.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "Jensen Huang coi hành vi 'chưng cất' AI là cạnh tranh",
       "url": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
       "at": 1796382000000,
       "topic": "ai",
       "score": 8,
       "summary": "CEO Nvidia Jensen Huang cho rằng các công ty phát triển AI đều sẽ \"chưng cất\" mô hình sản phẩm đối thủ ở \"mức độ nào đó\".",
-      "image": "thumbs/b957393aab5cfaf559b1397a.webp",
+      "image": "thumbs/3eadc967f0732afd0d87c1ba.webp",
       "source": "VnExpress"
     },
     {
@@ -29,7 +39,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "Discovery Loop, startup AI do nhà khoa học Lê Viết Quốc đồng sáng lập, huy động 1,2 tỷ USD ở vòng gọi vốn hạt giống, sau bốn tháng thành lập.",
-      "image": "thumbs/8ee2997c26ee2047c3447d76.webp",
+      "image": "thumbs/471aaffdcbff794163e73989.webp",
       "source": "VnExpress"
     },
     {
@@ -39,17 +49,7 @@
       "topic": "ai",
       "score": 6,
       "summary": "Nguyên Chủ tịch kiêm CEO Google Eric Schmidt cùng các lãnh đạo công nghệ và đầu tư tham gia chấm giải tại Giải thưởng Âu Lạc Grand Prize 2026.",
-      "image": "thumbs/d8678e015b1cd3b1f69aa281.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "Mỹ cảnh báo nguy cơ AI bẻ khóa hệ thống mã hóa toàn cầu",
-      "url": "https://vnexpress.net/my-canh-bao-nguy-co-ai-be-khoa-he-thong-ma-hoa-toan-cau-5152106.html",
-      "at": 1796345447000,
-      "topic": "ai",
-      "score": 6,
-      "summary": "Cơ quan An ninh Quốc gia Mỹ (NSA) phát cảnh báo nghiêm trọng sau phát hiện từ Anthropic, thúc giục tổ chức và công ty công nghệ chuyển đổi khẩn cấp sang chuẩn mã hóa hậu lượng tử.",
-      "image": "thumbs/9c5b451c84b3dfb68e43801d.webp",
+      "image": "thumbs/5b5610d4a5cd3522c678a065.webp",
       "source": "VnExpress"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-05T03:39:58.854908+07:00",
+  "updatedAt": "2026-12-05T06:44:14.307161+07:00",
   "items": [
     {
       "title": "Nền tảng AI Việt giúp robot tự vận hành trong tòa nhà",
@@ -9,7 +9,7 @@
       "topic": "ai",
       "score": 10,
       "summary": "R2R - AI Robotics Control System, nền tảng phần mềm do SoftWorld Vietnam phát triển, giúp kết nối và điều phối robot với thang máy cùng các hệ thống quản trị trong tòa nhà.",
-      "image": "thumbs/787525cd0bc834a96d888063.webp",
+      "image": "thumbs/611aeba2d4f3dfe818f9547f.webp",
       "source": "VnExpress"
     },
     {
@@ -29,7 +29,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "Trong bài luận hơn 4.300 từ, CEO Anthropic Dario Amodei đánh giá quá trình phát triển AI đang ở mức nguy hiểm, đồng thời kêu gọi kìm hãm.",
-      "image": "thumbs/7b80f9bc4a624f39dfec447f.webp",
+      "image": "thumbs/86a8d9c0304e6f6e26470c78.webp",
       "source": "VnExpress"
     },
     {
@@ -39,7 +39,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "Thủ tướng Vanuatu Jotham Napat đề xuất hai nước hợp tác nghiên cứu, phát triển hạ tầng số, đào tạo nhân lực và chia sẻ kinh nghiệm phát triển, ứng dụng AI.",
-      "image": "thumbs/486e834aca3e16a1fb581191.webp",
+      "image": "thumbs/e2a267b679685810fc079dba.webp",
       "source": "VnExpress"
     },
     {
@@ -49,7 +49,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "ChatGPT 6.2 Astra được sử dụng để xác định danh tính một họa sĩ vô danh, mở ra đột phá trong lĩnh vực \"không mang tính xác định\".",
-      "image": "thumbs/0ff3b1df956dbe01747e406e.webp",
+      "image": "thumbs/17b28c4497996250be47b6f0.webp",
       "source": "VnExpress"
     }
   ]
