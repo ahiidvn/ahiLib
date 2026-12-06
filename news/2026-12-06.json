@@ -1,11 +1,21 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T06:30:30.372252+07:00",
+  "updatedAt": "2026-12-06T09:43:44.643388+07:00",
   "items": [
+    {
+      "title": "Người dùng ChatGPT Plus đã có thể sử dụng trợ lý AI cá nhân Dot",
+      "url": "https://thanhnien.vn/nguoi-dung-chatgpt-plus-da-co-the-su-dung-tro-ly-ai-ca-nhan-dot-185261206084047654.htm",
+      "at": 1796523720000,
+      "topic": "ai",
+      "score": 16,
+      "summary": "Trợ lý AI của OpenAI được thiết kế để đồng hành cùng người dùng, ghi nhớ thói quen và xử lý các nhiệm vụ dài hạn.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
       "url": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
-      "at": 1796490000000,
+      "at": 1796497200000,
       "topic": "ai",
       "score": 8,
       "summary": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
