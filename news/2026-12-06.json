@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T12:47:42.595307+07:00",
+  "updatedAt": "2026-12-06T15:40:37.512744+07:00",
   "items": [
     {
       "title": "Người dùng ChatGPT Plus đã có thể sử dụng trợ lý AI cá nhân Dot",
@@ -9,6 +9,26 @@
       "topic": "ai",
       "score": 16,
       "summary": "Trợ lý AI của OpenAI được thiết kế để đồng hành cùng người dùng, ghi nhớ thói quen và xử lý các nhiệm vụ dài hạn.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Elon Musk tin AI đạt đến 'điểm kỳ dị' công nghệ",
+      "url": "https://vnexpress.net/elon-musk-tin-ai-dat-den-diem-ky-di-cong-nghe-5152808.html",
+      "at": 1796540400000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Tỷ phú Elon Musk đồng tình với quan điểm AI sắp tiến đến \"điểm kỳ dị\", khi công nghệ này gây lo ngại sẽ phá vỡ các hệ thống bảo mật.",
+      "image": "thumbs/7f84bda6906584c729204a04.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Chip AI Nvidia giá cao 'cắt cổ' trên thị trường chợ đen Trung Quốc",
+      "url": "https://thanhnien.vn/chip-ai-nvidia-gia-cao-cat-co-tren-thi-truong-cho-den-trung-quoc-185261112082421954.htm",
+      "at": 1796536560000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Lệnh cấm của Mỹ khiến nguồn cung chip AI của Nvidia tại Trung Quốc ngày càng khan hiếm và được săn lùng trên chợ đen dù giá cao ngất ngưởng.",
       "image": "",
       "source": "Thanh Niên"
     },
@@ -30,16 +50,6 @@
       "score": 8,
       "summary": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
       "image": "thumbs/9867b0fc18e754df60f20207.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "Nvidia lập nhóm tình báo truy vết chip AI",
-      "url": "https://vnexpress.net/nvidia-lap-nhom-tinh-bao-truy-vet-chip-ai-5152839.html",
-      "at": 1796529600000,
-      "topic": "ai",
-      "score": 6,
-      "summary": "Nvidia thành lập nhóm GINS với nhiệm vụ đánh giá rủi ro an ninh quốc gia từ sản phẩm và khách hàng của công ty.",
-      "image": "thumbs/07ae7e63885256e616520ced.webp",
       "source": "VnExpress"
     }
   ]
