@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T09:43:44.643388+07:00",
+  "updatedAt": "2026-12-06T12:47:42.595307+07:00",
   "items": [
     {
       "title": "Người dùng ChatGPT Plus đã có thể sử dụng trợ lý AI cá nhân Dot",
@@ -13,6 +13,16 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "Intel bắt đầu sản xuất chip AI kích thước siêu lớn",
+      "url": "https://thanhnien.vn/intel-bat-dau-san-xuat-chip-ai-kich-thuoc-sieu-lon-185261204225048334.htm",
+      "at": 1796528280000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Với công nghệ EMIB-T, Intel hướng tới phát triển các bộ tăng tốc AI có quy mô tích hợp lớn hơn, tăng sức cạnh tranh với TSMC.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
       "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
       "url": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
       "at": 1796497200000,
@@ -20,6 +30,16 @@
       "score": 8,
       "summary": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
       "image": "thumbs/9867b0fc18e754df60f20207.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Nvidia lập nhóm tình báo truy vết chip AI",
+      "url": "https://vnexpress.net/nvidia-lap-nhom-tinh-bao-truy-vet-chip-ai-5152839.html",
+      "at": 1796529600000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Nvidia thành lập nhóm GINS với nhiệm vụ đánh giá rủi ro an ninh quốc gia từ sản phẩm và khách hàng của công ty.",
+      "image": "thumbs/07ae7e63885256e616520ced.webp",
       "source": "VnExpress"
     }
   ]
