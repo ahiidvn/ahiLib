@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T15:40:37.512744+07:00",
+  "updatedAt": "2026-12-06T18:39:22.092391+07:00",
   "items": [
     {
       "title": "Người dùng ChatGPT Plus đã có thể sử dụng trợ lý AI cá nhân Dot",
@@ -11,6 +11,16 @@
       "summary": "Trợ lý AI của OpenAI được thiết kế để đồng hành cùng người dùng, ghi nhớ thói quen và xử lý các nhiệm vụ dài hạn.",
       "image": "",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "Cựu CEO GitHub tuyển một học sinh 14 tuổi",
+      "url": "https://vnexpress.net/cuu-ceo-github-tuyen-mot-hoc-sinh-14-tuoi-5152906.html",
+      "at": 1796547600000,
+      "topic": "code",
+      "score": 10,
+      "summary": "Cựu CEO GitHub Thomas Dohmke cho biết đã tuyển một nhân sự 14 tuổi khi nhận ra cần thay đổi tiêu chí, cách thức tuyển dụng trong thời đại AI.",
+      "image": "thumbs/02df87107c7f4bb97d659c99.webp",
+      "source": "VnExpress"
     },
     {
       "title": "Elon Musk tin AI đạt đến 'điểm kỳ dị' công nghệ",
@@ -41,16 +51,6 @@
       "summary": "Với công nghệ EMIB-T, Intel hướng tới phát triển các bộ tăng tốc AI có quy mô tích hợp lớn hơn, tăng sức cạnh tranh với TSMC.",
       "image": "",
       "source": "Thanh Niên"
-    },
-    {
-      "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
-      "url": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
-      "at": 1796497200000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
-      "image": "thumbs/9867b0fc18e754df60f20207.webp",
-      "source": "VnExpress"
     }
   ]
 }
