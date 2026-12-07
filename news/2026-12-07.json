@@ -1,7 +1,17 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T16:17:30.027027+07:00",
+  "updatedAt": "2026-12-07T18:45:46.872297+07:00",
   "items": [
+    {
+      "title": "Chrome và Firefox bỏ công nghệ mã hóa cũ: Internet có bên bờ sụp đổ?",
+      "url": "https://thanhnien.vn/chrome-va-firefox-bo-cong-nghe-ma-hoa-cu-internet-co-ben-bo-sup-do-18526120707512219.htm",
+      "at": 1796640600000,
+      "topic": "web",
+      "score": 20,
+      "summary": "Hai nhà phát triển trình duyệt Google Chrome và Mozilla Firefox đồng loạt tuyên bố sẽ loại bỏ công nghệ mã hóa cũ dựa trên thuật toán P-256 để đảm bảo an toàn trước sự phát triển của AI.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "OpenAI và Anthropic cảnh báo nguy cơ bảo mật internet từ AI",
       "url": "https://thanhnien.vn/openai-va-anthropic-canh-bao-nguy-co-bao-mat-internet-tu-ai-185261206214244979.htm",
@@ -33,24 +43,14 @@
       "source": "Thanh Niên"
     },
     {
-      "title": "Google Maps dùng AI như thế nào để dự đoán tắc đường?",
-      "url": "https://thanhnien.vn/google-maps-dung-ai-nhu-the-nao-de-du-doan-tac-duong-185261207122036437.htm",
-      "at": 1796621160000,
+      "title": "YouTube siết kiếm tiền từ nhạc AI, nghệ sĩ thật hưởng lợi",
+      "url": "https://thanhnien.vn/youtube-siet-kiem-tien-tu-nhac-ai-nghe-si-that-duoc-huong-loi-185261207164420132.htm",
+      "at": 1796640540000,
       "topic": "ai",
       "score": 8,
-      "summary": "Google Maps kết hợp AI, dữ liệu lịch sử và thông tin thời gian thực để dự đoán ùn tắc, lựa chọn lộ trình phù hợp.",
+      "summary": "YouTube thay đổi chính sách chia doanh thu, khiến các bản nhạc được tạo hoàn toàn bằng AI mất đi một nguồn thu đáng kể.",
       "image": "",
       "source": "Thanh Niên"
-    },
-    {
-      "title": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD",
-      "url": "https://vnexpress.net/startup-viet-ai-hay-goi-von-tong-cong-hon-26-trieu-usd-5152920.html",
-      "at": 1796603151000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "AI Hay, startup có trụ sở tại TP HCM hoàn tất vòng gọi vốn mới, nâng tổng vốn huy động lên hơn 26 triệu USD, đặt mục tiêu phát triển ra quốc tế.",
-      "image": "thumbs/e44c028807770e87a4005d01.webp",
-      "source": "VnExpress"
     }
   ]
 }
