@@ -1,7 +1,27 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T09:49:40.726400+07:00",
+  "updatedAt": "2026-12-07T12:57:39.383918+07:00",
   "items": [
+    {
+      "title": "OpenAI và Anthropic cảnh báo nguy cơ bảo mật internet từ AI",
+      "url": "https://thanhnien.vn/openai-va-anthropic-canh-bao-nguy-co-bao-mat-internet-tu-ai-185261206214244979.htm",
+      "at": 1796612820000,
+      "topic": "ai",
+      "score": 14,
+      "summary": "Những phát hiện mới trong quá trình thử nghiệm các mô hình trí tuệ nhân tạo đang thúc đẩy các công ty công nghệ nâng cấp hệ thống mật mã.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Gemini 4 Neon giúp Google vượt mặt Anthropic",
+      "url": "https://thanhnien.vn/gemini-4-neon-giup-google-vuot-mat-anthropic-185261207092954096.htm",
+      "at": 1796616000000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Gemini 4 Neon đang thể hiện sức mạnh bùng nổ giữa lo ngại AI làm lộ điểm yếu mã hóa.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Trả 2,25 triệu đồng mỗi tháng, người dùng Gemini vẫn bị giảm 40% hạn mức",
       "url": "https://thanhnien.vn/tra-225-trieu-dong-moi-thang-nguoi-dung-gemini-van-bi-giam-40-han-muc-185261207000612513.htm",
@@ -9,6 +29,16 @@
       "topic": "ai",
       "score": 10,
       "summary": "Dù trả phí hằng tháng, nhiều thuê bao Gemini AI Ultra cho biết họ bị giảm đáng kể dung lượng sử dụng sau đợt đặt lại hạn mức.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Google Maps dùng AI như thế nào để dự đoán tắc đường?",
+      "url": "https://thanhnien.vn/google-maps-dung-ai-nhu-the-nao-de-du-doan-tac-duong-185261207122036437.htm",
+      "at": 1796621160000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Google Maps kết hợp AI, dữ liệu lịch sử và thông tin thời gian thực để dự đoán ùn tắc, lựa chọn lộ trình phù hợp.",
       "image": "",
       "source": "Thanh Niên"
     },
