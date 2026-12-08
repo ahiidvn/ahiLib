@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T18:49:45.517710+07:00",
+  "updatedAt": "2026-12-09T03:40:43.686927+07:00",
   "items": [
     {
       "title": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học",
@@ -11,6 +11,26 @@
       "summary": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo.",
       "image": "",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "Ra mắt 2 trung tâm dữ liệu AI tại Hà Nội và TP.HCM",
+      "url": "https://thanhnien.vn/ra-mat-2-trung-tam-du-lieu-ai-tai-ha-noi-va-tphcm-185261208185227974.htm",
+      "at": 1796734740000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Hai trung tâm dữ liệu được thiết kế phục vụ chuyên biệt cho trí tuệ nhân tạo (AI) vừa được Viettel khai trương tại Hà Nội và TP.HCM, nâng tổng số trung tâm dữ liệu của tập đoàn này lên 17.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Việt Nam có thêm hai trung tâm dữ liệu AI",
+      "url": "https://vnexpress.net/viet-nam-co-them-hai-trung-tam-du-lieu-ai-5153894.html",
+      "at": 1796732761000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Hai trung tâm dữ liệu của Viettel tại Hà Nội và TP HCM đi vào hoạt động, bổ sung 60 MW công suất, cung cấp năng lực tính toán chuyên biệt cho AI.",
+      "image": "thumbs/352ecccfc022811dd10b6014.webp",
+      "source": "VnExpress"
     },
     {
       "title": "AI thúc đẩy những tiến bộ mới trong y học",
@@ -29,16 +49,6 @@
       "topic": "code",
       "score": 8,
       "summary": "Samsung chuẩn bị kết thúc hỗ trợ phần mềm cho một số smartphone Galaxy đời cũ, khiến người dùng cần cân nhắc thời điểm nâng cấp.",
-      "image": "",
-      "source": "Thanh Niên"
-    },
-    {
-      "title": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử",
-      "url": "https://thanhnien.vn/hack-truoc-giai-ma-sau-them-noi-lo-ve-ai-va-may-tinh-luong-tu-185261208060628604.htm",
-      "at": 1796698800000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "AI và công nghệ lượng tử có thể mở khóa những kho dữ liệu bí mật từng bị đánh cắp nhưng chưa được giải mã, đây mới là điều người dùng internet lo lắng.",
       "image": "",
       "source": "Thanh Niên"
     }
