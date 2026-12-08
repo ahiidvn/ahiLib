@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T12:50:19.526013+07:00",
+  "updatedAt": "2026-12-08T15:52:44.563138+07:00",
   "items": [
     {
       "title": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học",
@@ -11,6 +11,16 @@
       "summary": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo.",
       "image": "",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "AI thúc đẩy những tiến bộ mới trong y học",
+      "url": "https://vnexpress.net/ai-thuc-day-nhung-tien-bo-moi-trong-y-hoc-5153736.html",
+      "at": 1796713949000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Các nhà khoa học giới thiệu nhiều giải pháp ứng dụng AI hỗ trợ bác sĩ từ phân tích hình ảnh, dữ liệu di truyền đến tìm kiếm phương pháp điều trị, mở ra nhiều khả năng mới trong nghiên cứu y học.",
+      "image": "thumbs/c507c306638f82dd6c1e3787.webp",
+      "source": "VnExpress"
     },
     {
       "title": "Samsung chấm dứt hỗ trợ phần mềm cho loạt điện thoại Galaxy cũ",
