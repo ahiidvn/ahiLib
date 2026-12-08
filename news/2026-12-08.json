@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T09:48:15.173014+07:00",
+  "updatedAt": "2026-12-08T12:50:19.526013+07:00",
   "items": [
     {
       "title": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học",
@@ -9,6 +9,26 @@
       "topic": "ai",
       "score": 12,
       "summary": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Samsung chấm dứt hỗ trợ phần mềm cho loạt điện thoại Galaxy cũ",
+      "url": "https://thanhnien.vn/samsung-cham-dut-ho-tro-phan-mem-cho-loat-dien-thoai-galaxy-cu-185261208104630606.htm",
+      "at": 1796702040000,
+      "topic": "code",
+      "score": 8,
+      "summary": "Samsung chuẩn bị kết thúc hỗ trợ phần mềm cho một số smartphone Galaxy đời cũ, khiến người dùng cần cân nhắc thời điểm nâng cấp.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử",
+      "url": "https://thanhnien.vn/hack-truoc-giai-ma-sau-them-noi-lo-ve-ai-va-may-tinh-luong-tu-185261208060628604.htm",
+      "at": 1796698800000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "AI và công nghệ lượng tử có thể mở khóa những kho dữ liệu bí mật từng bị đánh cắp nhưng chưa được giải mã, đây mới là điều người dùng internet lo lắng.",
       "image": "",
       "source": "Thanh Niên"
     }
