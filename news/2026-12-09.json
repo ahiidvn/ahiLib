@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T13:27:55.480157+07:00",
+  "updatedAt": "2026-12-09T16:44:05.849035+07:00",
   "items": [
     {
       "title": "Bên trong trung tâm dữ liệu AI của Viettel",
@@ -9,7 +9,7 @@
       "topic": "ai",
       "score": 10,
       "summary": "AI Data Center, vừa được Viettel khai trương, chứa hệ thống máy chủ công suất cao, dàn mát tương đương hàng nghìn tấn lạnh, phục vụ xử lý dữ liệu và huấn luyện trí tuệ nhân tạo.",
-      "image": "thumbs/e1b9281c3ee5bb7d143d5a57.webp",
+      "image": "thumbs/e91b645f2f8ecd5545a95859.webp",
       "source": "VnExpress"
     },
     {
@@ -23,13 +23,23 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "AI giúp tìm ra công thức chế tạo ổ cứng dung lượng 60 TB",
+      "url": "https://thanhnien.vn/ai-giup-tim-ra-cong-thuc-che-tao-o-cung-dung-luong-60-tb-18526120913473912.htm",
+      "at": 1796800920000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Một nhóm nghiên cứu tại Nhật Bản đã ứng dụng hệ thống AI để khám phá lớp phủ từ tính mới, hứa hẹn tăng gấp đôi mật độ lưu trữ của ổ cứng truyền thống.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
       "title": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'",
       "url": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
       "at": 1796792400000,
       "topic": "ai",
       "score": 8,
       "summary": "Chủ tịch Microsoft Brad Smith cho rằng con người có thể sớm mất kiểm soát AI và kêu gọi ban hành các quy định về an toàn ngay năm sau.",
-      "image": "thumbs/3539191b3584dde022e8ad2c.webp",
+      "image": "thumbs/23b145b4e58883113782d1e6.webp",
       "source": "VnExpress"
     },
     {
@@ -39,16 +49,6 @@
       "topic": "ai",
       "score": 8,
       "summary": "Những cuộc trao đổi giữa các hệ thống AI có thể chứa thông tin mà ngay cả những người phát triển chúng cũng khó giải mã.",
-      "image": "",
-      "source": "Thanh Niên"
-    },
-    {
-      "title": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới",
-      "url": "https://thanhnien.vn/google-tang-suc-ep-len-photoshop-voi-ai-tao-anh-the-he-moi-185261209100932212.htm",
-      "at": 1796786280000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Nano Banana 3 không chỉ tạo ảnh từ câu lệnh mà còn hỗ trợ tách lớp và chỉnh sửa từng đối tượng tương tự các phần mềm thiết kế chuyên nghiệp.",
       "image": "",
       "source": "Thanh Niên"
     }
