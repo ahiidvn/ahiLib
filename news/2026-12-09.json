@@ -1,7 +1,17 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T19:21:57.404627+07:00",
+  "updatedAt": "2026-12-10T03:56:35.688920+07:00",
   "items": [
+    {
+      "title": "Claude vượt ChatGPT trong bảng xu hướng tìm kiếm tại Việt Nam",
+      "url": "https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html",
+      "at": 1796821200000,
+      "topic": "ai",
+      "score": 16,
+      "summary": "Claude đứng thứ tư, cao hơn ChatGPT trong danh sách xu hướng tìm kiếm Google tại Việt Nam năm 2026.",
+      "image": "thumbs/000aa0caadbf7dfbda16b932.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Bên trong trung tâm dữ liệu AI của Viettel",
       "url": "https://vnexpress.net/ben-trong-trung-tam-du-lieu-ai-cua-viettel-5153935.html",
@@ -41,16 +51,6 @@
       "summary": "Chủ tịch Microsoft Brad Smith cho rằng con người có thể sớm mất kiểm soát AI và kêu gọi ban hành các quy định về an toàn ngay năm sau.",
       "image": "thumbs/3539191b3584dde022e8ad2c.webp",
       "source": "VnExpress"
-    },
-    {
-      "title": "Microsoft cảnh báo AI bắt đầu giao tiếp bằng ngôn ngữ riêng",
-      "url": "https://thanhnien.vn/microsoft-canh-bao-ai-bat-dau-giao-tiep-bang-ngon-ngu-rieng-185261209092908808.htm",
-      "at": 1796789340000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Những cuộc trao đổi giữa các hệ thống AI có thể chứa thông tin mà ngay cả những người phát triển chúng cũng khó giải mã.",
-      "image": "",
-      "source": "Thanh Niên"
     }
   ]
 }
