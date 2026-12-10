@@ -1,7 +1,17 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T06:50:02.677989+07:00",
+  "updatedAt": "2026-12-10T10:29:32.750508+07:00",
   "items": [
+    {
+      "title": "Từ khóa ngắn 'hết thời', người Việt thích đối thoại cùng AI khi tìm kiếm",
+      "url": "https://thanhnien.vn/tu-khoa-ngan-het-thoi-nguoi-viet-thich-doi-thoai-cung-ai-khi-tim-kiem-18526120921251758.htm",
+      "at": 1796867820000,
+      "topic": "ai",
+      "score": 12,
+      "summary": "Báo cáo tìm kiếm năm 2026 cho thấy hành vi tiếp cận thông tin của người Việt đang thay đổi khi giảm dùng từ khóa rời rạc, thay bằng đặt câu hỏi dài qua chế độ AI, tăng cường tra cứu công cụ trí tuệ nhân tạo.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Trải nghiệm hệ điều hành OriginOS 7: Mượt hơn, thêm trợ lý AI",
       "url": "https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html",
@@ -9,8 +19,18 @@
       "topic": "ai",
       "score": 8,
       "summary": "OriginOS 7 dựa trên nền tảng Android 17 của điện thoại Vivo có giao diện cá nhân hóa, tăng tốc mở ứng dụng, thêm tính năng, trợ lý AI cùng khả năng kết nối thiết bị Apple.",
-      "image": "thumbs/bca536265ffb2c8bce07a0aa.webp",
+      "image": "thumbs/a4e1bb17c90b22325136bcc3.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Công cụ miễn phí giúp Windows 11 giải phóng tới 6,2 GB RAM",
+      "url": "https://thanhnien.vn/cong-cu-mien-phi-giup-windows-11-giai-phong-toi-62-gb-ram-185261210015645182.htm",
+      "at": 1796865000000,
+      "topic": "code",
+      "score": 6,
+      "summary": "ZeroHook có thể giải phóng 6,2 GB RAM, giảm tiến trình nền và tiết kiệm thêm bộ nhớ đồ họa trên máy tính Windows 11.",
+      "image": "",
+      "source": "Thanh Niên"
     }
   ]
 }
