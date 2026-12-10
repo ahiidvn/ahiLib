@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T13:37:26.469818+07:00",
+  "updatedAt": "2026-12-10T16:52:00.351756+07:00",
   "items": [
     {
       "title": "Từ khóa ngắn 'hết thời', người Việt thích đối thoại cùng AI khi tìm kiếm",
@@ -9,6 +9,16 @@
       "topic": "ai",
       "score": 12,
       "summary": "Báo cáo tìm kiếm năm 2026 cho thấy hành vi tiếp cận thông tin của người Việt đang thay đổi khi giảm dùng từ khóa rời rạc, thay bằng đặt câu hỏi dài qua chế độ AI, tăng cường tra cứu công cụ trí tuệ nhân tạo.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Người Mỹ lo sợ AI xóa sổ nhân loại",
+      "url": "https://thanhnien.vn/nguoi-my-lo-so-ai-xoa-so-nhan-loai-185261210074837932.htm",
+      "at": 1796891220000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Khảo sát của Reuters cho thấy người Mỹ ngày càng mất thiện cảm với CEO Jensen Huang và hoài nghi AI về việc \"lấy cắp việc làm và xóa sổ loài người\".",
       "image": "",
       "source": "Thanh Niên"
     },
