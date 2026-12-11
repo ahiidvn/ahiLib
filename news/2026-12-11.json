@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T13:26:11.790306+07:00",
+  "updatedAt": "2026-12-11T16:36:11.160488+07:00",
   "items": [
     {
       "title": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
@@ -10,6 +10,16 @@
       "score": 10,
       "summary": "Từ điều chỉnh nhiệt độ phòng theo trạng thái giấc ngủ đến nhận diện thực phẩm và tối ưu chu trình giặt, AI tự động hóa một số thao tác trong sinh hoạt hằng ngày.",
       "image": "thumbs/a625fcc6589d635dd1375a85.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Kỹ sư Google từ chức do lo ngại về an toàn AI",
+      "url": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html",
+      "at": 1796973567000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Jeff Klingner, kỹ sư lâu năm tại Google, thông báo rời đi sau khi không thể thay đổi việc công ty phát triển AI thiếu thận trọng.",
+      "image": "thumbs/daedd21db496f67808a08a58.webp",
       "source": "VnExpress"
     },
     {
