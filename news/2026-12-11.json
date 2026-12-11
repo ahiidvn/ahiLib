@@ -1,7 +1,17 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T06:56:50.116997+07:00",
+  "updatedAt": "2026-12-11T10:24:32.120307+07:00",
   "items": [
+    {
+      "title": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
+      "url": "https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html",
+      "at": 1796954400000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Từ điều chỉnh nhiệt độ phòng theo trạng thái giấc ngủ đến nhận diện thực phẩm và tối ưu chu trình giặt, AI tự động hóa một số thao tác trong sinh hoạt hằng ngày.",
+      "image": "thumbs/a625fcc6589d635dd1375a85.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
       "url": "https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html",
@@ -10,6 +20,16 @@
       "score": 8,
       "summary": "Công ty Magic (Mỹ) sa thải 1/3 nhân viên và từ chối khoản đầu tư giúp đạt mức định giá 10 tỷ USD để chuyển hướng phát triển AI an toàn.",
       "image": "thumbs/423f9447b25139f59802eceb.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận",
+      "url": "https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html",
+      "at": 1796950800000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Microsoft phát hành bản vá cho ba lỗ hổng bảo mật trên Microsoft Office và ASP.NET Core, ghi nhận đóng góp phát hiện của FPT Smart Cloud, tập đoàn FPT, ngày 8/12.",
+      "image": "thumbs/4e6cc34aeb98fede5a583a7c.webp",
       "source": "VnExpress"
     }
   ]
