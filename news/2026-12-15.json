@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T04:03:06.247036+07:00",
+  "items": [
+    {
+      "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
+      "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html",
+      "at": 1797272446000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Apple phát hành bản RC của iOS 27.3, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe với Apple Intelligence.",
+      "image": "thumbs/d40757e7b96f7afad6d778ce.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Ba bài toán kinh điển thách thức AI",
+      "url": "https://vnexpress.net/ba-bai-toan-kinh-dien-thach-thuc-ai-5156088.html",
+      "at": 1797267600000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Dù đã phá giải hàng loạt vấn đề toán học thuộc hàng khó nhất, AI vẫn chưa thể chinh phục một số bài toán mở về đa thức, số nguyên tố sinh đôi và hình học đại số.",
+      "image": "thumbs/5c6b4aa418788eccc38beeef.webp",
+      "source": "VnExpress"
+    }
+  ]
+}
