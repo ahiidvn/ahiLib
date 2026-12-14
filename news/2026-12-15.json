@@ -1,7 +1,17 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T04:03:06.247036+07:00",
+  "updatedAt": "2026-12-15T06:58:14.603071+07:00",
   "items": [
+    {
+      "title": "Neuralese và nỗi lo khi AI 'nói chuyện' bằng ngôn ngữ riêng",
+      "url": "https://vnexpress.net/neuralese-va-noi-lo-khi-ai-noi-chuyen-bang-ngon-ngu-rieng-5155759.html",
+      "at": 1797285600000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Sự phát triển của AI tự chủ thúc đẩy hình thành ngôn ngữ thần kinh (Neuralese), có thể tạo thách thức giám sát và kiểm soát trong tương lai.",
+      "image": "thumbs/2394f4f2b76de19e73c262e7.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
       "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html",
