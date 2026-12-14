@@ -1,7 +1,17 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T13:54:44.895889+07:00",
+  "updatedAt": "2026-12-14T17:13:02.174111+07:00",
   "items": [
+    {
+      "title": "Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên",
+      "url": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html",
+      "at": 1797237087000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Huawei Cloud cung cấp hơn 5.000 tài sản chung và hơn 1.000 tài sản chuyên ngành thông qua AgentArts và phiên bản mã nguồn mở openJiuwen.",
+      "image": "thumbs/dff6ab22d7d65539703a67e2.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "GPT-6.3 Astra giúp tạo game Người Nhện chơi trực tiếp trên trình duyệt",
       "url": "https://thanhnien.vn/gpt-63-astra-giup-tao-game-nguoi-nhen-choi-truc-tiep-tren-trinh-duyet-185261214090812122.htm",
