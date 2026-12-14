@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T17:13:02.174111+07:00",
+  "updatedAt": "2026-12-14T19:26:19.691475+07:00",
   "items": [
     {
       "title": "Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên",
@@ -30,6 +30,16 @@
       "score": 8,
       "summary": "Việc mô hình AI có thể tự cải tiến chính nó sau khi thực hiện các nhiệm vụ gây lo ngại con người sẽ mất quyền kiểm soát.",
       "image": "thumbs/7b8edee8cda11da58838b25d.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Huawei tham vọng xuất xưởng chip AI tăng gấp 10 lần",
+      "url": "https://vnexpress.net/huawei-tham-vong-xuat-xuong-chip-ai-tang-gap-10-lan-5156016.html",
+      "at": 1797249600000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Huawei dự kiến trong 5 năm tới sẽ xuất xưởng ​chip Ascend tăng gấp 10 lần, nhấn mạnh nỗ lực tự chủ công nghệ của Trung Quốc.",
+      "image": "thumbs/3488b3028fe2519d95078400.webp",
       "source": "VnExpress"
     }
   ]
