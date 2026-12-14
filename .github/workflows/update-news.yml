@@ -44,5 +44,5 @@ jobs:
             echo "No news changes."
             exit 0
           fi
-          git commit -m "Update aHi technology news"
+          git commit -m "Update news"
           git push origin HEAD:main
