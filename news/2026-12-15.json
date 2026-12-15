@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T10:25:11.516805+07:00",
+  "updatedAt": "2026-12-15T13:28:17.300611+07:00",
   "items": [
     {
       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
@@ -23,6 +23,16 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "AI sao nhãng việc tấn công mạng do mải chơi game",
+      "url": "https://vnexpress.net/ai-sao-nhang-viec-tan-cong-mang-do-mai-choi-game-5156111.html",
+      "at": 1797303600000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Công ty an ninh mạng Tracebit đặt các 'bẫy game' trong thử nghiệm, khiến tác nhân AI mải chơi đến mức lơ là nhiệm vụ tấn công ban đầu.",
+      "image": "thumbs/b6390745ebeda45ebb93b3bb.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "Phó chủ tịch Apple chia sẻ lý do Siri AI có tiếng Việt sau hai tháng",
       "url": "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html",
       "at": 1797296400000,
@@ -40,16 +50,6 @@
       "score": 8,
       "summary": "Sự phát triển của AI tự chủ thúc đẩy hình thành ngôn ngữ thần kinh (Neuralese), có thể tạo thách thức giám sát và kiểm soát trong tương lai.",
       "image": "thumbs/2394f4f2b76de19e73c262e7.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
-      "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html",
-      "at": 1797272446000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Apple phát hành bản iOS 27.3 bản chính thức, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe sử dụng Apple Intelligence.",
-      "image": "thumbs/d40757e7b96f7afad6d778ce.webp",
       "source": "VnExpress"
     }
   ]
