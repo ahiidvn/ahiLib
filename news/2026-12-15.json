@@ -1,7 +1,17 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T16:46:24.409457+07:00",
+  "updatedAt": "2026-12-15T19:15:08.996613+07:00",
   "items": [
+    {
+      "title": "Google Gemini miễn phí thêm công cụ trợ giúp hữu ích",
+      "url": "https://thanhnien.vn/google-gemini-mien-phi-them-cong-cu-tro-giup-huu-ich-185261215160645525.htm",
+      "at": 1797335280000,
+      "topic": "ai",
+      "score": 16,
+      "summary": "Google đưa AI Agent vào Gemini miễn phí tại một số thị trường, cho phép trợ lý tự xử lý email, lịch trình và nhiều công việc.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
       "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
@@ -40,16 +50,6 @@
       "score": 8,
       "summary": "Công ty an ninh mạng Tracebit đặt các 'bẫy game' trong thử nghiệm, khiến tác nhân AI mải chơi đến mức lơ là nhiệm vụ tấn công ban đầu.",
       "image": "thumbs/b6390745ebeda45ebb93b3bb.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "Phó chủ tịch Apple chia sẻ lý do Siri AI có tiếng Việt sau hai tháng",
-      "url": "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html",
-      "at": 1797296400000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Phó chủ tịch Apple Greg Joswiak cho biết kiến trúc mới của Siri AI cùng sự ưu tiên thị trường Việt Nam giúp ngôn ngữ bản địa được hỗ trợ chỉ sau hai tháng.",
-      "image": "thumbs/c81c693bb24d2f814e3eea6a.webp",
       "source": "VnExpress"
     }
   ]
