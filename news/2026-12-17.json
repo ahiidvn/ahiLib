@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T15:37:41.780275+07:00",
+  "updatedAt": "2026-12-17T18:24:40.234458+07:00",
   "items": [
     {
       "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
@@ -9,7 +9,27 @@
       "topic": "ai",
       "score": 14,
       "summary": "Không chỉ lo AI giành việc, nhiều người còn sợ nhân loại diệt vong, giảm tư duy phản biện... buộc các chuyên gia tâm lý phải tìm phương pháp điều trị mới.",
-      "image": "thumbs/854caf6e01bfa4ddd392a478.webp",
+      "image": "thumbs/ea7fdf5bed9d377cf89b6874.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Trợ lý AI giúp TV Samsung ‘đối thoại tự nhiên’ với người dùng",
+      "url": "https://vnexpress.net/tro-ly-ai-giup-tv-samsung-doi-thoai-tu-nhien-voi-nguoi-dung-5157159.html",
+      "at": 1797496200000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Samsung tích hợp Trợ lý AI trên danh mục TV 2026, cho phép người dùng đặt câu hỏi bằng giọng nói, tìm kiếm nội dung, nhận gợi ý cá nhân hóa và tương tác với nhiều mô hình AI.",
+      "image": "thumbs/2c4379918b5a08ace9717c8d.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "AI phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học",
+      "url": "https://vnexpress.net/ai-phat-hien-dau-hieu-sai-sot-trong-hang-tram-bai-bao-khoa-hoc-5157252.html",
+      "at": 1797497108000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Các chuyên gia điều tra gian lận dùng AI kiểm tra lượng dữ liệu khổng lồ trong tài liệu nghiên cứu, phát hiện dấu hiệu vi phạm trong hàng trăm công trình khoa học đã công bố.",
+      "image": "thumbs/b25c104278642c1aea3174ab.webp",
       "source": "VnExpress"
     }
   ]
