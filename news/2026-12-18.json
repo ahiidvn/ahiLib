@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T09:31:48.783423+07:00",
+  "items": [
+    {
+      "title": "Cẩn thận khi để ChatGPT tự điều khiển máy tính",
+      "url": "https://thanhnien.vn/can-than-khi-de-chatgpt-tu-dieu-khien-may-tinh-18526121800212401.htm",
+      "at": 1797558600000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "ChatGPT ngày càng có khả năng điều khiển máy tính thay người dùng, nhưng những sai sót của AI có thể dẫn đến hậu quả khó lường.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic",
+      "url": "https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html",
+      "at": 1797550781000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
+      "image": "thumbs/d2d1a986ee76e132a67f7ca1.webp",
+      "source": "VnExpress"
+    }
+  ]
+}
