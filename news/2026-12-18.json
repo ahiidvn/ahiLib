@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T15:36:34.409194+07:00",
+  "updatedAt": "2026-12-18T18:25:31.294630+07:00",
   "items": [
     {
       "title": "Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng",
@@ -9,7 +9,7 @@
       "topic": "ai",
       "score": 10,
       "summary": "Kỹ sư phần mềm Riley Walz thừa nhận dùng AI để hoàn thành toàn bộ chương trình cao đẳng, lấy bằng mà \"không học được gì\".",
-      "image": "thumbs/d12b1c02cf3d5f6c96046cae.webp",
+      "image": "thumbs/c462b98d93793255d8d5751a.webp",
       "source": "VnExpress"
     },
     {
@@ -23,13 +23,23 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "'Sếp' Anthropic: AI đang định hình lịch sử nhân loại",
+      "url": "https://vnexpress.net/sep-anthropic-ai-dang-dinh-hinh-lich-su-nhan-loai-5157549.html",
+      "at": 1797577200000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Jack Clark, nhà đồng sáng lập Anthropic, dự báo tốc độ phát triển AI năm 2027 sẽ gấp 10 lần năm nay, nhưng cảnh báo hệ lụy nếu thiếu cơ chế kiểm soát.",
+      "image": "thumbs/1f56e5e86511dbfbd0a9b0c1.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic",
       "url": "https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html",
       "at": 1797550781000,
       "topic": "ai",
       "score": 6,
       "summary": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
-      "image": "thumbs/d2d1a986ee76e132a67f7ca1.webp",
+      "image": "thumbs/66dd0b162af0279e2cac86ff.webp",
       "source": "VnExpress"
     }
   ]
