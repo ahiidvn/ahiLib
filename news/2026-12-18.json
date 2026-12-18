@@ -1,7 +1,17 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T09:31:48.783423+07:00",
+  "updatedAt": "2026-12-18T12:29:11.376245+07:00",
   "items": [
+    {
+      "title": "Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng",
+      "url": "https://vnexpress.net/ky-su-dung-ai-hoc-thay-toan-bo-chuong-trinh-cao-dang-5157370.html",
+      "at": 1797563286000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Kỹ sư phần mềm Riley Walz thừa nhận dùng AI để hoàn thành toàn bộ chương trình cao đẳng, lấy bằng mà \"không học được gì\".",
+      "image": "thumbs/d12b1c02cf3d5f6c96046cae.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Cẩn thận khi để ChatGPT tự điều khiển máy tính",
       "url": "https://thanhnien.vn/can-than-khi-de-chatgpt-tu-dieu-khien-may-tinh-18526121800212401.htm",
