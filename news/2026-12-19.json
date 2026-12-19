@@ -1,7 +1,17 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T15:27:06.937832+07:00",
+  "updatedAt": "2026-12-19T18:18:15.349853+07:00",
   "items": [
+    {
+      "title": "Người dùng Claude sắp có thêm nhiều cách làm việc với AI",
+      "url": "https://thanhnien.vn/nguoi-dung-claude-sap-co-them-nhieu-cach-lam-viec-voi-ai-18526121911392984.htm",
+      "at": 1797670080000,
+      "topic": "ai",
+      "score": 14,
+      "summary": "Anthropic vừa bổ sung loạt tính năng giúp người dùng Claude có thể soạn thảo văn bản, phiên dịch và thực hiện nhiều công việc thông qua giọng nói.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Cách mạng AI trong toán học trở thành đột phá của năm",
       "url": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html",
