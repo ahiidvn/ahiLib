@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T14:20:10.509216+07:00",
+  "updatedAt": "2026-12-20T20:55:56.295043+07:00",
   "items": [
     {
       "title": "Dùng ChatGPT để tự bào chữa, một người đàn ông gặp rắc rối pháp lý",
@@ -13,6 +13,16 @@
       "source": "Thanh Niên"
     },
     {
+      "title": "Việt Nam cần kỹ sư AI có thể làm chủ công nghệ lõi",
+      "url": "https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html",
+      "at": 1797732000000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Việt Nam có hàng chục nghìn nhà phát triển AI, nhưng vẫn cần thêm đội ngũ đủ năng lực huấn luyện mô hình ngôn ngữ lớn, theo các chuyên gia.",
+      "image": "thumbs/65db3a56b522e4933067b603.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "Anthropic chi 100 triệu USD kiểm chứng giả thuyết sinh học từ AI",
       "url": "https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html",
       "at": 1797717600000,
@@ -23,14 +33,24 @@
       "source": "VnExpress"
     },
     {
-      "title": "AI tìm ra thuật toán có tiềm năng phá mã Bitcoin",
-      "url": "https://vnexpress.net/ai-tim-ra-thuat-toan-co-tiem-nang-pha-ma-bitcoin-5158005.html",
-      "at": 1797739200000,
+      "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
+      "url": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
+      "at": 1797767407000,
       "topic": "ai",
       "score": 8,
-      "summary": "Một nhà nghiên cứu Trung Quốc dùng mô hình GPT-6.3 Astra của OpenAI để tạo ra thuật toán có thể bẻ khóa mật mã bảo vệ nhiều hệ thống Intenet và Bitcoin mà không cần máy tính lượng tử.",
-      "image": "thumbs/d5c9d3a78f3c125d1231afa3.webp",
+      "summary": "Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như \"thảm họa Chernobyl của AI\".",
+      "image": "thumbs/dbadcae6ecff26ec802b6c83.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Google ra mắt Gemini Helium nhanh và rẻ hơn cho tác vụ nặng",
+      "url": "https://thanhnien.vn/google-ra-mat-gemini-helium-nhanh-va-re-hon-cho-tac-vu-nang-18526122012081898.htm",
+      "at": 1797751200000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Bản nâng cấp từ Gemini Hydrogen hạ độ trễ, giảm chi phí và đạt kết quả ngang hoặc vượt thế hệ trước trên các bài kiểm tra chuẩn.",
+      "image": "",
+      "source": "Thanh Niên"
     }
   ]
 }
