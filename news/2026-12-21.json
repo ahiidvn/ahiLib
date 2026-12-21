@@ -1,7 +1,37 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T15:02:13.360430+07:00",
+  "updatedAt": "2026-12-22T02:59:27.672146+07:00",
   "items": [
+    {
+      "title": "Giới lập trình Việt xáo trộn vì AI năm 2026",
+      "url": "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html",
+      "at": 1797837073000,
+      "topic": "code",
+      "score": 18,
+      "summary": "AI năm 2026 đang chuyển từ việc hỗ trợ viết code nhanh hơn sang tác nhân tự động hóa quy trình, làm thay đổi vai trò lập trình viên tại Việt Nam.",
+      "image": "thumbs/59cf35a6f3389a14a2df67c5.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "AI của OpenAI 'kết hôn, có con' ngoài kịch bản thử nghiệm",
+      "url": "https://vnexpress.net/ai-cua-openai-ket-hon-co-con-ngoai-kich-ban-thu-nghiem-5158446.html",
+      "at": 1797841800000,
+      "topic": "ai",
+      "score": 14,
+      "summary": "OpenAI cho biết phải dừng một thử nghiệm nội bộ sau khi các tác nhân theo đuổi mục đích riêng như xây dựng thế giới ảo để tổ chức đám cưới, thậm chí có \"con gái\".",
+      "image": "thumbs/3c50359d8031f66d5b7c400a.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Hà Nội khởi công tổ hợp công nghệ AI gần 7.600 tỉ đồng tại Hòa Lạc",
+      "url": "https://thanhnien.vn/ha-noi-khoi-cong-to-hop-cong-nghe-ai-gan-7600-ti-dong-tai-hoa-lac-185261221163523438.htm",
+      "at": 1797845220000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Với vốn đầu tư gần 7.600 tỉ đồng, G-Campus tại Hòa Lạc được kỳ vọng sẽ bổ sung hạ tầng tính toán AI, thúc đẩy nghiên cứu, phát triển công nghệ lõi và kinh tế số của Thủ đô.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
     {
       "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
       "url": "https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html",
@@ -13,14 +43,14 @@
       "source": "VnExpress"
     },
     {
-      "title": "Toàn cảnh cuộc đua của các ông lớn AI trong năm 2026",
-      "url": "https://thanhnien.vn/toan-canh-cuoc-dua-cua-cac-ong-lon-ai-trong-nam-2026-185261219142329052.htm",
-      "at": 1797821280000,
+      "title": "OpenAI tuyên bố giải thêm một bài toán triệu USD",
+      "url": "https://vnexpress.net/openai-tuyen-bo-giai-them-mot-bai-toan-trieu-usd-5158317.html",
+      "at": 1797824493000,
       "topic": "ai",
       "score": 8,
-      "summary": "Cùng nhìn lại toàn bộ đường đua AI của năm 2026, trong khi Mỹ ráo riết tìm kiếm doanh thu, thì Trung Quốc phá giá, còn Apple lại âm thầm thắng lớn.",
-      "image": "",
-      "source": "Thanh Niên"
+      "summary": "OpenAI cho biết tác nhân của họ tiếp tục chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải suốt gần một thế kỷ qua.",
+      "image": "thumbs/ea6f65ac89b1ae0684076265.webp",
+      "source": "VnExpress"
     }
   ]
 }
