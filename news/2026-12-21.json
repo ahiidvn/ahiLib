@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T08:45:06.502223+07:00",
+  "updatedAt": "2026-12-21T15:02:13.360430+07:00",
   "items": [
     {
       "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
@@ -11,6 +11,16 @@
       "summary": "Ngày càng có nhiều bằng chứng cho thấy AI đang thu hẹp cơ hội việc làm của người trẻ, khiến lo ngại về tương lai nghề nghiệp của họ trở nên có cơ sở, theo Reuters.",
       "image": "thumbs/97ce7c5d9f654f2f78df380f.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Toàn cảnh cuộc đua của các ông lớn AI trong năm 2026",
+      "url": "https://thanhnien.vn/toan-canh-cuoc-dua-cua-cac-ong-lon-ai-trong-nam-2026-185261219142329052.htm",
+      "at": 1797821280000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Cùng nhìn lại toàn bộ đường đua AI của năm 2026, trong khi Mỹ ráo riết tìm kiếm doanh thu, thì Trung Quốc phá giá, còn Apple lại âm thầm thắng lớn.",
+      "image": "",
+      "source": "Thanh Niên"
     }
   ]
 }
