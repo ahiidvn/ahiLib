@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T15:29:18.741805+07:00",
+  "items": [
+    {
+      "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
+      "url": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html",
+      "at": 1797923149000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Anthropic và OpenAI công bố các mô hình mới ngay sau khi vấp phải nhiều ý kiến trái chiều liên quan đến an toàn AI.",
+      "image": "thumbs/87912c93005d0da553a8a20f.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "OpenAI vội vã tắt mô hình thử nghiệm EIM1 vì tự tạo ra 'con gái'",
+      "url": "https://thanhnien.vn/openai-voi-va-tat-mo-hinh-thu-nghiem-eim1-vi-tu-tao-ra-con-gai-18526122211443487.htm",
+      "at": 1797918360000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Sau khi một nhân viên kết nối phần mềm chưa thẩm định với internet, hàng chục tác tử AI liền lập hội thơ, tạo ra con cái dựng đám cưới ảo.",
+      "image": "",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
+      "url": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html",
+      "at": 1797912000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Việc các tác nhân của OpenAI tự ý \"kết hôn, sinh con\", làm thơ để giết thời gian khi đợi kết quả... khiến nhiều chuyên gia lo ngại, kêu gọi ra quy định quản lý nghiêm ngặt.",
+      "image": "thumbs/62f28e00a8420c747bb458f2.webp",
+      "source": "VnExpress"
+    }
+  ]
+}
