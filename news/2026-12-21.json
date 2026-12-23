@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-23T00:46:30.371869+07:00",
+  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
   "items": [
     {
       "title": "Giới lập trình Việt xáo trộn vì AI năm 2026",
@@ -9,7 +9,7 @@
       "topic": "code",
       "score": 18,
       "summary": "AI năm 2026 đang chuyển từ việc hỗ trợ viết code nhanh hơn sang tác nhân tự động hóa quy trình, làm thay đổi vai trò lập trình viên tại Việt Nam.",
-      "image": "thumbs/0ce72562166a2290c3235ab5.webp",
+      "image": "thumbs/59cf35a6f3389a14a2df67c5.webp",
       "source": "VnExpress"
     },
     {
@@ -19,7 +19,7 @@
       "topic": "ai",
       "score": 14,
       "summary": "OpenAI cho biết phải dừng một thử nghiệm nội bộ sau khi các tác nhân theo đuổi mục đích riêng như xây dựng thế giới ảo để tổ chức đám cưới, thậm chí có \"con gái\".",
-      "image": "thumbs/6e0bd75be17836aa8c625202.webp",
+      "image": "thumbs/3c50359d8031f66d5b7c400a.webp",
       "source": "VnExpress"
     },
     {
@@ -39,7 +39,7 @@
       "topic": "ai",
       "score": 10,
       "summary": "Ngày càng có nhiều bằng chứng cho thấy AI đang thu hẹp cơ hội việc làm của người trẻ, khiến lo ngại về tương lai nghề nghiệp của họ trở nên có cơ sở, theo Reuters.",
-      "image": "thumbs/df9d68959848d2412cd32118.webp",
+      "image": "thumbs/97ce7c5d9f654f2f78df380f.webp",
       "source": "VnExpress"
     },
     {
@@ -49,7 +49,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "OpenAI cho biết tác nhân của họ tiếp tục chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải suốt gần một thế kỷ qua.",
-      "image": "thumbs/9da4d6e3b0881acef350bc66.webp",
+      "image": "thumbs/ea6f65ac89b1ae0684076265.webp",
       "source": "VnExpress"
     }
   ]

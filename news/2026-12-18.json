@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-23T00:46:30.371869+07:00",
+  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
   "items": [
     {
       "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
@@ -9,7 +9,7 @@
       "topic": "ai",
       "score": 10,
       "summary": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.",
-      "image": "thumbs/0c14288deba22a4a4f8d7b85.webp",
+      "image": "thumbs/15523ecd1d0f56a5be143fa5.webp",
       "source": "VnExpress"
     },
     {
@@ -19,7 +19,7 @@
       "topic": "ai",
       "score": 10,
       "summary": "Kỹ sư phần mềm Riley Walz thừa nhận dùng AI để hoàn thành toàn bộ chương trình cao đẳng, lấy bằng mà \"không học được gì\".",
-      "image": "thumbs/c462b98d93793255d8d5751a.webp",
+      "image": "thumbs/d12b1c02cf3d5f6c96046cae.webp",
       "source": "VnExpress"
     },
     {
@@ -39,7 +39,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "Jack Clark, nhà đồng sáng lập Anthropic, dự báo tốc độ phát triển AI năm 2027 sẽ gấp 10 lần năm nay, nhưng cảnh báo hệ lụy nếu thiếu cơ chế kiểm soát.",
-      "image": "thumbs/1f56e5e86511dbfbd0a9b0c1.webp",
+      "image": "thumbs/a524439df1f8092e4b9efe63.webp",
       "source": "VnExpress"
     },
     {
@@ -49,7 +49,7 @@
       "topic": "ai",
       "score": 6,
       "summary": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
-      "image": "thumbs/66dd0b162af0279e2cac86ff.webp",
+      "image": "thumbs/d2d1a986ee76e132a67f7ca1.webp",
       "source": "VnExpress"
     }
   ]
