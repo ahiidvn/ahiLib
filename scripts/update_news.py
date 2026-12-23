@@ -18,11 +18,11 @@ OUT = ROOT / "news"
 FEEDS = [
     ("VnExpress", "https://vnexpress.net/rss/so-hoa.rss"),
     ("Thanh Niên", "https://thanhnien.vn/rss/cong-nghe.rss"),
-    ("Dân trí Công nghệ", "https://dantri.com.vn/rss/cong-nghe.rss"),
-    ("Znews Công nghệ", "https://znews.vn/rss/cong-nghe.rss"),
+    ("Dân trí", "https://dantri.com.vn/rss/cong-nghe.rss"),
+    ("Znews", "https://znews.vn/rss/cong-nghe.rss"),
     ("Tinh tế", "https://tinhte.vn/rss/"),
-    ("VTV Công nghệ", "https://vtv.vn/rss/cong-nghe.rss"),
-    ("VnEconomy Kinh tế số", "https://vneconomy.vn/kinh-te-so.rss"),
+    ("VTV", "https://vtv.vn/rss/cong-nghe.rss"),
+    ("VnEconomy", "https://vneconomy.vn/kinh-te-so.rss"),
 ]
 NEWS_HOSTS = (
     "vnexpress.net",
