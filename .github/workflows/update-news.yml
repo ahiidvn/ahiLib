@@ -3,7 +3,8 @@ name: ahiLib - Update technology news
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 2,5,8,11,20,23 * * *'
+    - cron: '0 19,21,23 * * *'
+    - cron: '0 1,3,5,7,9,11,13 * * *'
   push:
     branches: [main]
     paths:
