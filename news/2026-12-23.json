@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T10:27:39.733609+07:00",
+  "items": [
+    {
+      "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+      "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html",
+      "at": 1797988368000,
+      "topic": "view",
+      "score": 6,
+      "summary": "Satya Nadella, CEO Microsoft, chỉ trích các công ty AI tạo mô hình làm gia tăng nguy cơ tấn công mạng, sau đó khiến doanh nghiệp phải chi thêm tiền để tự bảo vệ.",
+      "image": "thumbs/b8da81d719542146fa9ff32f.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "ChatGPT có thể 'bắt quả tang' ánh nhìn của người trong video?",
+      "url": "https://znews.vn/thuc-hu-chuyen-chatgpt-bat-qua-tang-anh-nhin-cua-nguoi-trong-video-post1704945.html",
+      "at": 1797986076000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Nhiều clip lan truyền khẳng định GPT-6.3 Astra \"bắt quả tang\" ánh nhìn của người trong video. Thực tế, phần lớn là clip mô phỏng nhằm mục đích giải trí.",
+      "image": "thumbs/e4e8c07bae7790ed100240ea.webp",
+      "source": "Znews Công nghệ"
+    }
+  ]
+}

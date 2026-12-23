@@ -1,7 +1,17 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
+  "updatedAt": "2026-12-23T10:27:39.733609+07:00",
   "items": [
+    {
+      "title": "Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic",
+      "url": "https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html",
+      "at": 1797550781000,
+      "topic": "ai",
+      "score": 14,
+      "summary": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
+      "image": "thumbs/d2d1a986ee76e132a67f7ca1.webp",
+      "source": "VnExpress"
+    },
     {
       "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
       "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html",
@@ -40,16 +50,6 @@
       "score": 8,
       "summary": "Jack Clark, nhà đồng sáng lập Anthropic, dự báo tốc độ phát triển AI năm 2027 sẽ gấp 10 lần năm nay, nhưng cảnh báo hệ lụy nếu thiếu cơ chế kiểm soát.",
       "image": "thumbs/a524439df1f8092e4b9efe63.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic",
-      "url": "https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html",
-      "at": 1797550781000,
-      "topic": "ai",
-      "score": 6,
-      "summary": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
-      "image": "thumbs/d2d1a986ee76e132a67f7ca1.webp",
       "source": "VnExpress"
     }
   ]

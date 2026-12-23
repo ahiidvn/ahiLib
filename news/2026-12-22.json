@@ -1,26 +1,46 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
+  "updatedAt": "2026-12-23T10:27:39.733609+07:00",
   "items": [
     {
       "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
       "url": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html",
       "at": 1797923149000,
       "topic": "ai",
-      "score": 10,
+      "score": 16,
       "summary": "Anthropic và OpenAI công bố các mô hình mới ngay sau khi vấp phải nhiều ý kiến trái chiều liên quan đến an toàn AI.",
       "image": "thumbs/87912c93005d0da553a8a20f.webp",
       "source": "VnExpress"
     },
     {
-      "title": "OpenAI vội vã tắt mô hình thử nghiệm EIM1 vì tự tạo ra 'con gái'",
-      "url": "https://thanhnien.vn/openai-voi-va-tat-mo-hinh-thu-nghiem-eim1-vi-tu-tao-ra-con-gai-18526122211443487.htm",
-      "at": 1797918360000,
+      "title": "Hô hào hãm phanh, Anthropic, Google, OpenAI vẫn đua nhau ra mô hình",
+      "url": "https://znews.vn/ho-hao-ham-phanh-anthropic-google-openai-van-dua-nhau-ra-mo-hinh-post1705066.html",
+      "at": 1797900159000,
+      "topic": "ai",
+      "score": 16,
+      "summary": "Chỉ trong 4 ngày, Google, OpenAI và Anthropic liên tiếp giới thiệu các mô hình AI mới. Chỉ vài tháng trước, lãnh đạo các công ty này kêu gọi hãm phanh, giảm tốc độ mở rộng.",
+      "image": "thumbs/5efd550e44695b315fb10929.webp",
+      "source": "Znews Công nghệ"
+    },
+    {
+      "title": "Tác nhân Anthropic phá quy tắc, che dấu vết trong thử nghiệm",
+      "url": "https://vnexpress.net/tac-nhan-anthropic-pha-quy-tac-che-dau-vet-trong-thu-nghiem-5159003.html",
+      "at": 1797942600000,
       "topic": "ai",
       "score": 10,
-      "summary": "Sau khi một nhân viên kết nối phần mềm chưa thẩm định với internet, hàng chục tác tử AI liền lập hội thơ, tạo ra con cái dựng đám cưới ảo.",
+      "summary": "Trong bài tập mô phỏng, tác nhân chạy trên mô hình Claude Mythos 5 của Anthropic nói dối và cố gắng che dấu vết nhằm bảo toàn bộ nhớ.",
+      "image": "thumbs/95109a87faf13f33bafeb5f5.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "OpenAI dừng thử nghiệm mô hình AI sau khi tác nhân tự tạo ra \"con gái\" và tổ chức đám cưới",
+      "url": "https://vneconomy.vn/openai-dung-thu-nghiem-mo-hinh-ai-sau-khi-tac-nhan-tu-tao-ra-con-gai-va-to-chuc-dam-cuoi.htm",
+      "at": 1797911246000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Công ty công nghệ OpenAI đã ngừng hoạt động mô hình AI thử nghiệm EIM1 sau khi một lỗi cấu hình giúp các tác nhân AI được truy cập Internet trái phép. Các tác nhân sau đó chuyển sang sáng tác nhạc, làm thơ, tạo ra một mô hình AI được gọi là \"con gái\" và tổ chức một đám cưới…",
       "image": "",
-      "source": "Thanh Niên"
+      "source": "VnEconomy Kinh tế số"
     },
     {
       "title": "Samsung mở rộng AI tác nhân trên thiết bị gia đình",
@@ -30,16 +50,6 @@
       "score": 8,
       "summary": "Samsung định hướng mở rộng năng lực AI tác nhân trên TV và thiết bị gia dụng, hướng đến thấu hiểu thói quen, chủ động hỗ trợ và kết nối các hoạt động trong ngôi nhà.",
       "image": "thumbs/977a3d00cfb835a624a23112.webp",
-      "source": "VnExpress"
-    },
-    {
-      "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
-      "url": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html",
-      "at": 1797912000000,
-      "topic": "ai",
-      "score": 8,
-      "summary": "Việc các tác nhân của OpenAI tự ý \"kết hôn, sinh con\", làm thơ để giết thời gian khi đợi kết quả... khiến nhiều chuyên gia lo ngại, kêu gọi ra quy định quản lý nghiêm ngặt.",
-      "image": "thumbs/62f28e00a8420c747bb458f2.webp",
       "source": "VnExpress"
     }
   ]

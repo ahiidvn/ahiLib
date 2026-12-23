@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
+  "updatedAt": "2026-12-23T10:27:39.733609+07:00",
   "items": [
     {
       "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
@@ -41,6 +41,16 @@
       "summary": "Các chuyên gia điều tra gian lận dùng AI kiểm tra lượng dữ liệu khổng lồ trong tài liệu nghiên cứu, phát hiện dấu hiệu vi phạm trong hàng trăm công trình khoa học đã công bố.",
       "image": "thumbs/680f4f7e19ebf9aa69a08ecc.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Nhiều ngân hàng từ chối đề nghị cấp thêm tín dụng cho OpenAI",
+      "url": "https://vneconomy.vn/nhieu-ngan-hang-tu-choi-de-nghi-cap-them-tin-dung-cho-openai.htm",
+      "at": 1797492926000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "OpenAI đang gặp khó khăn trong việc thuyết phục một số ngân hàng cấp thêm tín dụng trước khi công ty tiến hành phát hành cổ phiếu lần đầu ra công chúng (IPO)...",
+      "image": "",
+      "source": "VnEconomy Kinh tế số"
     }
   ]
 }

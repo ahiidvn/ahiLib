@@ -1,15 +1,15 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
+  "updatedAt": "2026-12-23T10:27:39.733609+07:00",
   "items": [
     {
       "title": "Người dùng Claude sắp có thêm nhiều cách làm việc với AI",
       "url": "https://thanhnien.vn/nguoi-dung-claude-sap-co-them-nhieu-cach-lam-viec-voi-ai-18526121911392984.htm",
       "at": 1797670080000,
       "topic": "ai",
-      "score": 14,
+      "score": 10,
       "summary": "Anthropic vừa bổ sung loạt tính năng giúp người dùng Claude có thể soạn thảo văn bản, phiên dịch và thực hiện nhiều công việc thông qua giọng nói.",
-      "image": "",
+      "image": "thumbs/d4feab760cf9297a3dbdafbd.webp",
       "source": "Thanh Niên"
     },
     {
@@ -23,6 +23,16 @@
       "source": "VnExpress"
     },
     {
+      "title": "Tài năng toán học của Anthropic xin lỗi vì 'hành vi bất thường'",
+      "url": "https://vnexpress.net/tai-nang-toan-hoc-cua-anthropic-xin-loi-vi-hanh-vi-bat-thuong-5158013.html",
+      "at": 1797686939000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Levent Alpöge, thành viên nhóm kỹ thuật tại Anthropic, xin lỗi vì những bài viết khó hiểu trên X và các bản chứng minh toán học lộn xộn.",
+      "image": "thumbs/7a857ac7171cb4fd61b8e058.webp",
+      "source": "VnExpress"
+    },
+    {
       "title": "AI có thể chinh phục vật lý sau toán học?",
       "url": "https://vnexpress.net/ai-co-the-chinh-phuc-vat-ly-sau-toan-hoc-5150924.html",
       "at": 1797613200000,
@@ -31,6 +41,16 @@
       "summary": "Cộng đồng vật lý đang đón nhận AI với nhiều phản ứng trái ngược sau khi các mô hình tiên tiến tạo ra nhiều đột phá làm chao đảo giới toán học.",
       "image": "thumbs/fb2264f1f9ea53b766440543.webp",
       "source": "VnExpress"
+    },
+    {
+      "title": "Việt Nam cần những nền tảng AI riêng",
+      "url": "https://vneconomy.vn/viet-nam-can-nhung-nen-tang-ai-rieng.htm",
+      "at": 1797643929000,
+      "topic": "view",
+      "score": 6,
+      "summary": "Dữ liệu, đặc biệt là dữ liệu cá nhân, hiện được xác định giá trị nhất trong nền kinh tế số. Tuy nhiên, thời gian qua đã xuất hiện những rủi ro đáng lưu ý trong quá trình thu thập, sử dụng và quản lý dữ liệu cá nhân...",
+      "image": "",
+      "source": "VnEconomy Kinh tế số"
     }
   ]
 }

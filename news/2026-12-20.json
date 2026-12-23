@@ -1,17 +1,7 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-23T07:02:10.980864+07:00",
+  "updatedAt": "2026-12-23T10:27:39.733609+07:00",
   "items": [
-    {
-      "title": "Dùng ChatGPT để tự bào chữa, một người đàn ông gặp rắc rối pháp lý",
-      "url": "https://thanhnien.vn/dung-chatgpt-de-tu-bao-chua-mot-nguoi-dan-ong-gap-rac-roi-phap-ly-185261219105708245.htm",
-      "at": 1797732900000,
-      "topic": "ai",
-      "score": 10,
-      "summary": "Một người đàn ông Mỹ sử dụng AI để đối đầu Airbnb tại tòa, nhưng cách công cụ này tiếp cận tài liệu mật lại khiến ông bị xử lý.",
-      "image": "",
-      "source": "Thanh Niên"
-    },
     {
       "title": "Việt Nam cần kỹ sư AI có thể làm chủ công nghệ lõi",
       "url": "https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html",
@@ -33,6 +23,16 @@
       "source": "VnExpress"
     },
     {
+      "title": "Nữ lãnh đạo Anthropic giàu nhất nước Mỹ dù không học công nghệ",
+      "url": "https://dantri.com.vn/cong-nghe/nu-lanh-dao-anthropic-giau-nhat-nuoc-my-du-khong-hoc-cong-nghe-20261219002146961.htm",
+      "at": 1797773941000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "(Dân trí) - Daniela Amodei, đồng sáng lập Anthropic, trở thành người phụ nữ tự thân giàu nhất nước Mỹ với tài sản ước tính 33 tỷ USD. Đáng chú ý, bà xuất thân từ ngành văn học, không có bằng cấp về công nghệ.",
+      "image": "thumbs/566897835a7d07330e4d0fad.webp",
+      "source": "Dân trí Công nghệ"
+    },
+    {
       "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
       "url": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
       "at": 1797767407000,
@@ -49,7 +49,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "Bản nâng cấp từ Gemini Hydrogen hạ độ trễ, giảm chi phí và đạt kết quả ngang hoặc vượt thế hệ trước trên các bài kiểm tra chuẩn.",
-      "image": "",
+      "image": "thumbs/835e148c263a9b2d2a0dc77d.webp",
       "source": "Thanh Niên"
     }
   ]
