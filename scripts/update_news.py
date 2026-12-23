@@ -17,18 +17,62 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "news"
 FEEDS = [
     ("VnExpress", "https://vnexpress.net/rss/so-hoa.rss"),
-    ("Tuổi Trẻ", "https://tuoitre.vn/rss/nhip-song-so.rss"),
     ("Thanh Niên", "https://thanhnien.vn/rss/cong-nghe.rss"),
-    ("VietNamNet", "https://vietnamnet.vn/rss/cong-nghe.rss"),
-    ("GenK", "https://genk.vn/rss/home.rss"),
+    ("Dân trí Công nghệ", "https://dantri.com.vn/rss/cong-nghe.rss"),
+    ("Znews Công nghệ", "https://znews.vn/rss/cong-nghe.rss"),
+    ("Tinh tế", "https://tinhte.vn/rss/"),
+    ("VTV Công nghệ", "https://vtv.vn/rss/cong-nghe.rss"),
+    ("VnEconomy Kinh tế số", "https://vneconomy.vn/kinh-te-so.rss"),
 ]
-NEWS_HOSTS = ("vnexpress.net", "tuoitre.vn", "thanhnien.vn", "vietnamnet.vn", "genk.vn")
-IMAGE_HOSTS = ("vnecdn.net", "mediacdn.vn", "vnncdn.net", "vietnamnet.vn", "vnexpress.net")
+NEWS_HOSTS = (
+    "vnexpress.net",
+    "thanhnien.vn",
+    "dantri.com.vn",
+    "znews.vn",
+    "tinhte.vn",
+    "vtv.vn",
+    "vneconomy.vn",
+)
+IMAGE_HOSTS = (
+    "vcdn1-vnexpress.vnecdn.net",
+    "images2.thanhnien.vn",
+    "cdnphoto.dantri.com.vn",
+    "photo.znews.vn",
+    "photo2.tinhte.vn",
+    "cdn-images.vtv.vn",
+    "premedia.vneconomy.vn",
+)
 PATTERNS = {
-    "web": r"website|trang web|\bseo\b|blogger|wordpress|trình duyệt|chrome|firefox|tên miền|thiết kế web|google search",
-    "ai": r"\bai\b|trí tuệ nhân tạo|chatgpt|gemini|openai|claude|copilot|chatbot|prompt|deepseek|mô hình ngôn ngữ",
-    "code": r"lập trình|mã nguồn|javascript|python|github|tự động hóa|power automate|\bsql\b|\bvba\b|phần mềm|công cụ|tiện ích",
-    "view": r"chuyển đổi số|cuộc sống số|xu hướng công nghệ|kinh tế số|việc làm|tương lai công nghệ|kỹ năng số|quyền riêng tư",
+    "web": (
+        r"\b(?:websites?|trang web|seo|blogger|wordpress|trình duyệt|"
+        r"google chrome|chrome devtools|firefox|microsoft edge|tên miền|"
+        r"thiết kế web|phát triển web|google search|search console|"
+        r"googlebot|core web vitals|lập chỉ mục|web hosting|"
+        r"html5?|css|pwa|webgpu)\b"
+    ),
+    "ai": (
+        r"(?-i:\bAI\b)|"
+        r"\b(?:trí tuệ nhân tạo|chatgpt|gemini|openai|anthropic|"
+        r"claude|copilot|chatbot|deepseek|mô hình ngôn ngữ|"
+        r"mô hình tạo sinh|học máy|học sâu|llms?|"
+        r"ai tạo sinh|ai tác nhân|tác nhân ai|ai agents?|"
+        r"prompt engineering|kỹ thuật viết prompt)\b"
+    ),
+    "code": (
+        r"\b(?:lập trình|mã nguồn|javascript|typescript|python|"
+        r"node\.js|react\.js|vue\.js|github|gitlab|"
+        r"power automate|power apps|google apps script|"
+        r"tự động h[oó]a quy trình|tự động h[oó]a công việc|"
+        r"sql|vba|apis?|webhooks?|ci/cd|docker|kubernetes|"
+        r"kiểm thử phần mềm|phát triển phần mềm)\b"
+    ),
+    "view": (
+        r"\b(?:chuyển đổi số|cuộc sống số|đời sống số|xu hướng công nghệ|"
+        r"kinh tế số|tương lai công nghệ|kỹ năng số|quyền riêng tư|"
+        r"dữ liệu cá nhân|bảo vệ dữ liệu|an toàn số|an ninh mạng|"
+        r"lừa đảo trực tuyến|hạ tầng số|chính phủ số|"
+        r"việc làm ngành công nghệ|tương lai việc làm)\b"
+    ),
 }
 HEADERS = {"User-Agent": "aHiNews/1.0 (+https://www.ahi.id.vn)", "Accept": "*/*"}
 
