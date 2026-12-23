@@ -1,7 +1,27 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T10:53:14.969929+07:00",
+  "updatedAt": "2026-12-23T18:54:01.249919+07:00",
   "items": [
+    {
+      "title": "OpenAI ra GPT-6.2 Cyber, AI tự tìm lỗ hổng và vá luôn firmware của router",
+      "url": "https://tinhte.vn/thread/openai-ra-gpt-6-2-cyber-ai-tu-tim-lo-hong-va-va-luon-firmware-cua-router.4203436/",
+      "at": 1798008171000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Ngày 21/12 theo giờ Mỹ, OpenAI giới thiệu GPT-6.2 Cyber, mô hình AI chuyên về bảo mật mạng, có thể tự tìm lỗ hổng trong phần mềm và firmware rồi tự viết bản vá, kể cả khi không có mã nguồn. Đây là...",
+      "image": "",
+      "source": "Tinh tế"
+    },
+    {
+      "title": "Những \"nhà máy AI\" mở ra cơ hội mới cho kinh tế số Việt Nam",
+      "url": "https://dantri.com.vn/cong-nghe/nhung-nha-may-ai-mo-ra-co-hoi-moi-cho-kinh-te-so-viet-nam-20261223155547196.htm",
+      "at": 1798018525000,
+      "topic": "view",
+      "score": 8,
+      "summary": "(Dân trí) - Khi trí tuệ nhân tạo (AI) ngày càng được tích hợp sâu vào đời sống và sản xuất, việc làm chủ những \"nhà máy AI\" sẽ mở ra cơ hội phát triển ngành công nghiệp này tại Việt Nam.",
+      "image": "thumbs/626e6b1428c0af74b5f15a0d.webp",
+      "source": "Dân trí"
+    },
     {
       "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
       "url": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html",

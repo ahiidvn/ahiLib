@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-23T10:53:14.969929+07:00",
+  "updatedAt": "2026-12-23T18:54:01.249919+07:00",
   "items": [
     {
       "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
@@ -43,14 +43,14 @@
       "source": "VnEconomy"
     },
     {
-      "title": "Samsung mở rộng AI tác nhân trên thiết bị gia đình",
-      "url": "https://vnexpress.net/samsung-mo-rong-ai-tac-nhan-tren-thiet-bi-gia-dinh-5159021.html",
-      "at": 1797940800000,
+      "title": "NVIDIA ra Nemotron 3.5 Decision 8B: model mở chuyên ra quyết định cho AI agent",
+      "url": "https://tinhte.vn/thread/nvidia-ra-nemotron-3-5-decision-8b-model-mo-chuyen-ra-quyet-dinh-cho-ai-agent.4203251/",
+      "at": 1797951178000,
       "topic": "ai",
       "score": 8,
-      "summary": "Samsung định hướng mở rộng năng lực AI tác nhân trên TV và thiết bị gia dụng, hướng đến thấu hiểu thói quen, chủ động hỗ trợ và kết nối các hoạt động trong ngôi nhà.",
-      "image": "thumbs/977a3d00cfb835a624a23112.webp",
-      "source": "VnExpress"
+      "summary": "Tuần rồi, NVIDIA giới thiệu Nemotron 3.5 Decision, model mở tự quyết định đầu tiên của hãng, với 8 tỷ tham số cùng khả năng tự lựa chọn AI Agent theo vòng lặp nhất định để xử lý vấn đề, còn model...",
+      "image": "",
+      "source": "Tinh tế"
     }
   ]
 }
