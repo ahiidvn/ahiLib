@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-24T06:37:00.873155+07:00",
+  "updatedAt": "2026-12-24T13:52:01.875344+07:00",
   "items": [
     {
       "title": "Hà Nội khởi công tổ hợp công nghệ AI gần 7.600 tỉ đồng tại Hòa Lạc",
@@ -19,7 +19,7 @@
       "topic": "code",
       "score": 10,
       "summary": "AI năm 2026 đang chuyển từ việc hỗ trợ viết code nhanh hơn sang tác nhân tự động hóa quy trình, làm thay đổi vai trò lập trình viên tại Việt Nam.",
-      "image": "thumbs/59cf35a6f3389a14a2df67c5.webp",
+      "image": "",
       "source": "VnExpress"
     },
     {
@@ -39,7 +39,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "OpenAI cho biết phải dừng một thử nghiệm nội bộ sau khi các tác nhân theo đuổi mục đích riêng như xây dựng thế giới ảo để tổ chức đám cưới, thậm chí có \"con gái\".",
-      "image": "thumbs/3c50359d8031f66d5b7c400a.webp",
+      "image": "",
       "source": "VnExpress"
     },
     {
@@ -49,7 +49,7 @@
       "topic": "ai",
       "score": 8,
       "summary": "OpenAI cho biết tác nhân của họ tiếp tục chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải suốt gần một thế kỷ qua.",
-      "image": "thumbs/ea6f65ac89b1ae0684076265.webp",
+      "image": "",
       "source": "VnExpress"
     }
   ]

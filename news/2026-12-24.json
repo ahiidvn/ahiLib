@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T13:52:01.875344+07:00",
+  "items": [
+    {
+      "title": "Mô hình OpenAI mới đang khuấy động ngành game thế nào",
+      "url": "https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html",
+      "at": 1798083000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Mô hình GPT-6.3 Astra mới của OpenAI giúp một người có thể tạo ra trò chơi 3D trong vài giờ thay vì một đội ngũ phát triển làm trong vài tuần.",
+      "image": "",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Singapore nâng cảnh báo an ninh mạng, thúc giục doanh nghiệp hành động",
+      "url": "https://vneconomy.vn/singapore-nang-canh-bao-an-ninh-mang-thuc-giuc-doanh-nghiep-hanh-dong.htm",
+      "at": 1798080265000,
+      "topic": "view",
+      "score": 8,
+      "summary": "Trước làn sóng tấn công mạng gia tăng, được cho là có sự thúc đẩy từ AI, Singapore nâng mức cảnh báo an ninh mạng, thúc giục doanh nghiệp khẩn trương rà soát hệ thống phòng thủ, khắc phục lỗ hổng và chủ động ứng phó…",
+      "image": "",
+      "source": "VnEconomy"
+    }
+  ]
+}
