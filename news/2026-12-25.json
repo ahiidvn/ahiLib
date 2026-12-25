@@ -1,7 +1,17 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T09:55:04.033899+07:00",
+  "updatedAt": "2026-12-25T16:56:24.517389+07:00",
   "items": [
+    {
+      "title": "Cục An ninh mạng cảnh báo trào lưu khoe ảnh căn cước trên TikTok",
+      "url": "https://znews.vn/cuc-an-ninh-mang-canh-bao-trao-luu-khoe-anh-can-cuoc-tren-tiktok-post1705797.html",
+      "at": 1798170524000,
+      "topic": "view",
+      "score": 8,
+      "summary": "Một trào lưu đang thu hút hàng trăm nghìn lượt tương tác trên TikTok có thể khiến người dùng vô tình để lộ những dữ liệu cá nhân quan trọng.",
+      "image": "thumbs/66b35f0e3732b0b2a25c98db.webp",
+      "source": "Znews"
+    },
     {
       "title": "Rộ trào lưu dùng ChatGPT tạo ảnh với linh vật",
       "url": "https://dantri.com.vn/cong-nghe/ro-trao-luu-dung-chatgpt-tao-anh-voi-linh-vat-20261224125705308.htm",
@@ -11,6 +21,16 @@
       "summary": "(Dân trí) - Chỉ với một bức ảnh chân dung và câu lệnh đơn giản, người dùng có thể nhờ ChatGPT tìm ra loài động vật có nét tương đồng với mình và tạo bộ ảnh thời trang độc đáo.",
       "image": "thumbs/3cb11c9484b2385f1d2d7e55.webp",
       "source": "Dân trí"
+    },
+    {
+      "title": "Chatbot AI được đưa lên máy tính cầm tay Casio nhưng từ chối giải toán",
+      "url": "https://thanhnien.vn/chatbot-ai-duoc-dua-len-may-tinh-cam-tay-casio-nhung-tu-choi-giai-toan-185261224143832776.htm",
+      "at": 1798165620000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Không cần Wi-Fi hay máy chủ, mô hình AI siêu nhỏ USTM-1 vẫn trò chuyện ngoại tuyến với thái độ cáu kỉnh ngay trên máy tính đồ thị.",
+      "image": "thumbs/b6036b57d6433cc965095d2e.webp",
+      "source": "Thanh Niên"
     }
   ]
 }
