@@ -1,7 +1,27 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T16:56:24.517389+07:00",
+  "updatedAt": "2026-12-26T00:29:58.236702+07:00",
   "items": [
+    {
+      "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
+      "url": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
+      "at": 1798200000000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "OpenAI đăng hai tin tuyển dụng, tìm người phụ trách chiến lược bán lẻ và trưng bày sản phẩm, trong bối cảnh sắp tung ra phần cứng mới.",
+      "image": "thumbs/e34a493761626c93dc95c582.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Google gỡ bài viết thừa nhận AI làm giảm lượt truy cập website",
+      "url": "https://dantri.com.vn/cong-nghe/google-go-bai-viet-thua-nhan-ai-lam-giam-luot-truy-cap-website-20261224123112716.htm",
+      "at": 1798189767000,
+      "topic": "web",
+      "score": 8,
+      "summary": "(Dân trí) - Một bài viết trên blog chính thức của Google thừa nhận công cụ tìm kiếm AI khiến ngày càng ít người nhấp vào website nguồn. Tuy nhiên, bài viết nhanh chóng bị gỡ bỏ sau khi gây chú ý.",
+      "image": "thumbs/953a4cea2df49240d7c13b4f.webp",
+      "source": "Dân trí"
+    },
     {
       "title": "Cục An ninh mạng cảnh báo trào lưu khoe ảnh căn cước trên TikTok",
       "url": "https://znews.vn/cuc-an-ninh-mang-canh-bao-trao-luu-khoe-anh-can-cuoc-tren-tiktok-post1705797.html",
@@ -23,14 +43,14 @@
       "source": "Dân trí"
     },
     {
-      "title": "Chatbot AI được đưa lên máy tính cầm tay Casio nhưng từ chối giải toán",
-      "url": "https://thanhnien.vn/chatbot-ai-duoc-dua-len-may-tinh-cam-tay-casio-nhung-tu-choi-giai-toan-185261224143832776.htm",
-      "at": 1798165620000,
+      "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
+      "url": "https://vnexpress.net/tac-nhan-ai-tu-bia-du-lieu-cho-hacker-khi-duoc-giao-trom-tien-5160072.html",
+      "at": 1798192800000,
       "topic": "ai",
       "score": 6,
-      "summary": "Không cần Wi-Fi hay máy chủ, mô hình AI siêu nhỏ USTM-1 vẫn trò chuyện ngoại tuyến với thái độ cáu kỉnh ngay trên máy tính đồ thị.",
-      "image": "thumbs/b6036b57d6433cc965095d2e.webp",
-      "source": "Thanh Niên"
+      "summary": "Các đoạn hội thoại do Microsoft thu thập cho thấy hacker sử dụng AI để tấn công mạng với chi phí thấp, nhưng cũng gặp sự cố hài hước.",
+      "image": "thumbs/86fad2cef852ab2842fecc86.webp",
+      "source": "VnExpress"
     }
   ]
 }
