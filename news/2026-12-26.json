@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T16:28:49.334099+07:00",
+  "updatedAt": "2026-12-26T23:46:50.920663+07:00",
   "items": [
     {
       "title": "AI “sinh con”, tổ chức đám cưới ảo trong thử nghiệm nội bộ của OpenAI",
@@ -11,6 +11,16 @@
       "summary": "(Dân trí) - Các tác nhân AI trong thử nghiệm nội bộ của OpenAI đã tự sáng tác thơ, nhạc, tổ chức đám cưới ảo và huấn luyện một mô hình ngôn ngữ nhỏ từ những tác phẩm của mình, đặt tên mô hình này là “con gái”.",
       "image": "thumbs/9f9a60cb0960d850ca863b87.webp",
       "source": "Dân trí"
+    },
+    {
+      "title": "CES27: DEEPX giới thiệu chip AI tạo sinh 2nm 5W DX-M2 và nền tảng robot DX-Newton",
+      "url": "https://tinhte.vn/thread/ces27-deepx-gioi-thieu-chip-ai-tao-sinh-2nm-5w-dx-m2-va-nen-tang-robot-dx-newton.4204428/",
+      "at": 1798279506000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "DEEPX, công ty bán dẫn AI tiêu thụ điện năng cực thấp, vừa công bố những điểm nhấn công nghệ và ứng dụng Physical AI thực tế sẽ mang tới CES 2027, diễn ra từ ngày 6 đến 9/1/2027 tại Las Vegas. Với...",
+      "image": "",
+      "source": "Tinh tế"
     }
   ]
 }
