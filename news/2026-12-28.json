@@ -1,7 +1,17 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-29T04:23:28.853053+07:00",
+  "updatedAt": "2026-12-29T11:34:28.972440+07:00",
   "items": [
+    {
+      "title": "NVIDIA mở mã nguồn nano-code2video, giúp AI dựng cảnh 3D bằng code",
+      "url": "https://tinhte.vn/thread/nvidia-mo-ma-nguon-nano-code2video-giup-ai-dung-canh-3d-bang-code.4204794/",
+      "at": 1798451671000,
+      "topic": "code",
+      "score": 16,
+      "summary": "NVIDIA vừa phát hành công cụ mã nguồn mở nano-code2video thuộc dự án Nanolize trên GitHub theo giấy phép Apache 2.0. Giải pháp này giúp các tác nhân lập trình AI như Claude Code, Codex, Gemini...",
+      "image": "",
+      "source": "Tinh tế"
+    },
     {
       "title": "Diễn đàn kinh tế số Việt Nam 2026: Thúc đẩy doanh nghiệp công nghệ số nội địa",
       "url": "https://vneconomy.vn/dien-dan-kinh-te-so-viet-nam-2026-thuc-day-doanh-nghiep-cong-nghe-so-noi-dia.htm",
