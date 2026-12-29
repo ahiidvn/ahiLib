@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T11:34:28.972440+07:00",
+  "updatedAt": "2026-12-29T22:38:21.067920+07:00",
   "items": [
     {
       "title": "Cẩn trọng khi hỏi AI về các vấn đề sức khỏe",
@@ -11,6 +11,16 @@
       "summary": "ChatGPT, Gemini và Claude hay nhiều chatbot AI khác có thể thay đổi khuyến nghị y tế chỉ vì người dùng không đồng tình với câu trả lời ban đầu.",
       "image": "thumbs/f4fc1fb9681b48ad82f41eba.webp",
       "source": "Thanh Niên"
+    },
+    {
+      "title": "ChatGPT tạo ra cơn đau đầu mới cho Apple",
+      "url": "https://znews.vn/chatgpt-tao-ra-con-dau-dau-cho-apple-post1706771.html",
+      "at": 1798545567000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Codex Cloud cho phép tạo và thử ứng dụng iOS ngay trên điện thoại, nhưng cũng đẩy quy trình kiểm duyệt của Apple vào thế quá tải trước làn sóng app AI.",
+      "image": "thumbs/d745c9e32d5d317f581b827f.webp",
+      "source": "Znews"
     }
   ]
 }
