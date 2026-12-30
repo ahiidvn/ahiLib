@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T17:22:32.065935+07:00",
+  "items": [
+    {
+      "title": "Google bị đánh cắp mã nguồn hai mô hình AI Gemini",
+      "url": "https://vnexpress.net/google-bi-danh-cap-ma-nguon-hai-mo-hinh-ai-gemini-5161743.html",
+      "at": 1798603051000,
+      "topic": "ai",
+      "score": 18,
+      "summary": "Google cho biết hacker đã \"khai thác lỗ hổng liên quan đến thông tin đăng nhập nhân viên\", lấy bản sao mã nguồn Gemini 4 Hydrogen và Gemini 4 Carbon.",
+      "image": "thumbs/8b32056aaec973531162b04c.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Google bị tin tặc đánh cắp mã nguồn hai mô hình AI, đáng lo đến đâu?",
+      "url": "https://dantri.com.vn/cong-nghe/google-bi-tin-tac-danh-cap-ma-nguon-hai-mo-hinh-ai-dang-lo-den-dau-20261230111236928.htm",
+      "at": 1798604534000,
+      "topic": "code",
+      "score": 12,
+      "summary": "(Dân trí) - Google xác nhận tin tặc đã xâm nhập một môi trường thử nghiệm trên nền tảng đám mây và lấy được bản sao mã nguồn từ hai mô hình Gemini 4 Hydrogen và Gemini 4 Carbon.",
+      "image": "thumbs/75c7710c61b1944aaae74233.webp",
+      "source": "Dân trí"
+    },
+    {
+      "title": "Kỹ sư Anthropic xin lỗi vì thử nghiệm giống 'phần mềm gián điệp'",
+      "url": "https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html",
+      "at": 1798609164000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Kỹ sư Anthropic nhận sai sau khi công ty âm thầm thử nghiệm thu thập dữ liệu trên ứng dụng Claude dành cho máy tính mà người dùng không hay biết.",
+      "image": "thumbs/207682db044414ab724f5563.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Ứng dụng Claude bị phát hiện âm thầm quét hệ thống trên PC người dùng",
+      "url": "https://thanhnien.vn/ung-dung-claude-bi-phat-hien-am-tham-quet-he-thong-tren-pc-nguoi-dung-185261229163053638.htm",
+      "at": 1798595820000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Anthropic thừa nhận Claude Desktop từng âm thầm thử nghiệm chống lạm dụng và hiện đã tắt, sau khi bị phát hiện thu thập nhiều dữ liệu.",
+      "image": "thumbs/c7800ec13a32bca40e020dc0.webp",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Gemini có game khủng long ẩn chơi khi mất mạng như Chrome",
+      "url": "https://tinhte.vn/thread/gemini-co-game-khung-long-an-choi-khi-mat-mang-nhu-chrome.4204863/",
+      "at": 1798624233000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Gemini có game khủng long ẩn chơi khi mất mạng như Chrome Gemini đang giấu một game khủng long chơi lúc mất mạng giống hệt Chrome, chỉ khác con khủng long giờ bóng loáng như kim loại. Nhóm AssembleDebug của Android Authority kích hoạt được game này…",
+      "image": "thumbs/2708cbb784b76b1520320642.webp",
+      "source": "Tinh tế"
+    }
+  ]
+}
