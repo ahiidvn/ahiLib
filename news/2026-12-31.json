@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T17:16:31.864092+07:00",
+  "items": [
+    {
+      "title": "Rò rỉ mã nguồn Gemini 4 Carbon & Hydrogen: Google hở bảo mật hay chỉ là lỗi danh tính?",
+      "url": "https://tinhte.vn/thread/ro-ri-ma-nguon-gemini-4-carbon-hydrogen-google-ho-bao-mat-hay-chi-la-loi-danh-tinh.4205176/",
+      "at": 1798706718000,
+      "topic": "ai",
+      "score": 16,
+      "summary": "Ngày 29/12, Google thông báo một môi trường thử nghiệm trên cloud của hãng đã bị xâm nhập trong hai ngày 24 và 25/12, làm lộ bản sao code của Gemini 4 Hydrogen và Gemini 4 Carbon. Riêng Hydrogen...",
+      "image": "",
+      "source": "Tinh tế"
+    },
+    {
+      "title": "SpaceX bị cáo buộc bí mật dùng AI Claude để huấn luyện Grok",
+      "url": "https://dantri.com.vn/cong-nghe/spacex-bi-cao-buoc-bi-mat-dung-ai-claude-de-huan-luyen-grok-20261231002813713.htm",
+      "at": 1798675846000,
+      "topic": "ai",
+      "score": 14,
+      "summary": "(Dân trí) - Các kỹ sư SpaceX bị cáo buộc bí mật sử dụng mô hình trí tuệ nhân tạo Claude của Anthropic để huấn luyện chatbot Grok. SpaceX đã lập tức cắt quyền truy cập các công cụ AI của công ty đối với nhân viên.",
+      "image": "thumbs/e86d5c1983027c45fabcf3b5.webp",
+      "source": "Dân trí"
+    },
+    {
+      "title": "Elon Musk tạm cắt quyền truy cập AI Anthropic tại Tesla, SpaceX",
+      "url": "https://vnexpress.net/elon-musk-tam-cat-quyen-truy-cap-ai-anthropic-tai-tesla-spacex-5162103.html",
+      "at": 1798696800000,
+      "topic": "ai",
+      "score": 8,
+      "summary": "Elon Musk cho biết đã tạm thời cắt quyền sử dụng các mô hình AI Anthropic tại Tesla, SpaceX do \"dữ liệu bị sai lệch\", nhưng hiện đã nối lại.",
+      "image": "thumbs/b57d8fdd0d5de853ee838a77.webp",
+      "source": "VnExpress"
+    },
+    {
+      "title": "Hàn Quốc đặt cược lớn vào tham vọng trở thành cường quốc AI toàn cầu",
+      "url": "https://vneconomy.vn/han-quoc-dat-cuoc-lon-vao-tham-vong-tro-thanh-cuong-quoc-ai-toan-cau.htm",
+      "at": 1798693381000,
+      "topic": "ai",
+      "score": 6,
+      "summary": "Hàn Quốc đang đẩy mạnh đầu tư phát triển các mô hình trí tuệ nhân tạo (AI) tiên phong, hướng tới cạnh tranh với OpenAI và Anthropic. Chiến lược này dựa trên mô hình hợp tác công - tư, kết hợp nguồn lực doanh nghiệp với sự hỗ trợ và bảo vệ công nghệ từ Chính phủ…",
+      "image": "",
+      "source": "VnEconomy"
+    }
+  ]
+}
