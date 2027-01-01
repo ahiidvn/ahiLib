@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T17:44:57.383962+07:00",
+  "items": [
+    {
+      "title": "Sony: dữ liệu cá nhân người chơi để train AI, người dùng không thể từ chối",
+      "url": "https://tinhte.vn/thread/sony-du-lieu-ca-nhan-nguoi-choi-de-train-ai-nguoi-dung-khong-the-tu-choi.4205585/",
+      "at": 1798791128000,
+      "topic": "view",
+      "score": 10,
+      "summary": "Sony dữ liệu cá nhân người chơi để train AI, người dùng không thể từ chối Sony Interactive Entertainment vừa cập nhật Chính sách Quyền riêng tư PlayStation (bản tháng 8/2026, hiệu lực từ tháng...",
+      "image": "",
+      "source": "Tinh tế"
+    },
+    {
+      "title": "Anthropic phát hiện tấn công mạng bất thành cùng thời điểm Google AI bị xâm nhập",
+      "url": "https://vneconomy.vn/anthropic-phat-hien-tan-cong-mang-bat-thanh-cung-thoi-diem-google-ai-bi-xam-nhap.htm",
+      "at": 1798764483000,
+      "topic": "ai",
+      "score": 10,
+      "summary": "Công ty Anthropic đã phát hiện và ngăn chặn vụ xâm nhập hệ thống tương tự vụ việc Google vừa công bố. Anthropic cho biết chưa phát hiện dấu hiệu cho thấy bất kỳ dữ liệu nào bị đánh cắp...",
+      "image": "",
+      "source": "VnEconomy"
+    },
+    {
+      "title": "Loạt thay đổi lớn về đời sống số người Việt cần biết trong năm 2027",
+      "url": "https://thanhnien.vn/loat-thay-doi-lon-ve-doi-song-so-nguoi-viet-can-biet-trong-nam-2027-185270101104114864.htm",
+      "at": 1798790880000,
+      "topic": "view",
+      "score": 8,
+      "summary": "Từ ngày 1.1.2027, người bán hàng trên sàn thương mại điện tử phải được xác thực danh tính, người trẻ có 3 năm dùng miễn phí tên miền .vn, trong khi chỉ 4 ngày nữa, sàn giao dịch tài sản mã hóa đầu tiên của Việt Nam sẽ mở cửa.",
+      "image": "thumbs/2488b33fe698731087ddcb4c.webp",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Miễn phí tên miền '.vn' cho người trẻ, doanh nghiệp từ ngày 1.1",
+      "url": "https://thanhnien.vn/mien-phi-ten-mien-vn-cho-nguoi-tre-doanh-nghiep-tu-ngay-11-185270101073141245.htm",
+      "at": 1798768380000,
+      "topic": "web",
+      "score": 8,
+      "summary": "Từ ngày 1.1.2027, người dân, doanh nghiệp sẽ được miễn phí đăng ký và sử dụng tên miền quốc gia Việt Nam \".vn\" trong vòng 3 năm, thay vì 2 năm như trước.",
+      "image": "thumbs/67eeb481c46eca34d14b5d28.webp",
+      "source": "Thanh Niên"
+    },
+    {
+      "title": "Những cách giúp Google Chrome giảm ngốn RAM trên Windows 11",
+      "url": "https://thanhnien.vn/nhung-cach-giup-google-chrome-giam-ngon-ram-tren-windows-11-185261231224834668.htm",
+      "at": 1798767180000,
+      "topic": "web",
+      "score": 6,
+      "summary": "Chỉ với vài thao tác trong phần cài đặt, người dùng Windows 11 có thể hạn chế Chrome chiếm RAM khi duyệt web.",
+      "image": "thumbs/545e218fe506511fc1842a8a.webp",
+      "source": "Thanh Niên"
+    }
+  ]
+}
