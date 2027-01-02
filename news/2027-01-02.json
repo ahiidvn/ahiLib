@@ -1,7 +1,17 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T07:29:49.016610+07:00",
+  "updatedAt": "2027-01-02T16:57:06.740770+07:00",
   "items": [
+    {
+      "title": "Hacker đánh cắp mã nguồn Google Gemini",
+      "url": "https://znews.vn/hacker-danh-cap-ma-nguon-google-gemini-post1706953.html",
+      "at": 1798873805000,
+      "topic": "ai",
+      "score": 16,
+      "summary": "Đây là lần đầu tiên một nhà phát triển trí tuệ nhân tạo (AI) lớn xác nhận mã nguồn độc quyền của họ bị người ngoài đánh cắp.",
+      "image": "thumbs/156c7ed8574e855b1acdb417.webp",
+      "source": "Znews"
+    },
     {
       "title": "Nhiều tên miền '.vn' được miễn phí ba năm từ 2027",
       "url": "https://vnexpress.net/nhieu-ten-mien-vn-duoc-mien-phi-ba-nam-tu-2027-5162354.html",
